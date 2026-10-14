@@ -1,0 +1,2573 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: WooCommerce Product Attachment (Premium)\n"
+"Report-Msgid-Bugs-To: https://www.multidots.com/contact/\n"
+"POT-Creation-Date: 2022-09-08 10:16:01+00:00\n"
+"PO-Revision-Date: 2025-03-20 14:16+0000\n"
+"Last-Translator: \n"
+"Language-Team: German\n"
+"Language: de_DE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-KeywordsList: __;_e;_x;esc_html_e;esc_html\n"
+"X-Loco-Version: 2.7.1; wp-6.7.2\n"
+"X-Poedit-SearchPath-0: .\n"
+
+#: woocommerce-product-attachment.php:274
+msgid "%1$s requires %2$s to be installed & activated!"
+msgstr "%1$s erfordert, dass %2$s installiert und aktiviert ist!"
+
+#: admin/class-woocommerce-product-attachment-admin.php:827
+msgid "%1$s to review the document guide and download a sample CSV file."
+msgstr ""
+"%1$s um den Dokumentleitfaden zu lesen und eine CSV-Beispieldatei "
+"herunterzuladen."
+
+#. translators: %s: Link to documentation
+#: admin/partials/wcpoa-bulk-attachement-add.php:103
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:103
+msgid "%s to review the document guide."
+msgstr "%s, um den Dokumentenleitfaden zu überprüfen."
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:531
+#: admin/partials/wcpoa-bulk-attachement-add.php:534
+#: admin/partials/wcpoa-bulk-attachement-add.php:537
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:664
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:667
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:670
+#: admin/partials/wcpoa-product-attachment-settings.php:734
+#: admin/partials/wcpoa-product-attachment-settings.php:738
+#: admin/partials/wcpoa-product-attachment-settings.php:742
+msgid "-"
+msgstr "-"
+
+#: admin/partials/dots-upgrade-dashboard.php:244
+msgid "1 site"
+msgstr "1 Seite"
+
+#: admin/partials/dots-upgrade-dashboard.php:254
+msgid "14-Day money-back guarantee"
+msgstr "14 Tage Geld-zurück-Garantie"
+
+#: admin/partials/dots-upgrade-dashboard.php:257
+msgid "14-Day Satisfaction Guarantee"
+msgstr "14 Tage Zufriedenheitsgarantie"
+
+#: public/class-woocommerce-product-attachment-public.php:200
+msgid ""
+"<strong>This Attachement is Expired.</strong> You are no longer to download "
+"this attachement."
+msgstr ""
+"<strong>Dieser Anhang ist abgelaufen.</strong> Sie dürfen diesen Anhang "
+"nicht mehr herunterladen."
+
+#: admin/class-woocommerce-product-attachment-admin.php:309
+msgid ""
+"<strong>We need your support</strong> to keep updating and improving the "
+"plugin. Please <a href=\"%1$s\" target=\"_blank\">help us by leaving a good "
+"review</a> :) Thanks!"
+msgstr ""
+"<strong>Wir brauchen Ihre Unterstützung</strong>, um das Plugin weiter zu "
+"aktualisieren und zu verbessern. Bitte <a href=\"%1$s\" target=\"_blank\">"
+"helfen Sie uns, indem Sie eine gute Bewertung hinterlassen</a> :) Danke!"
+
+#: admin/partials/wcpoa-plugin-quick-info.php:63
+#| msgid ""
+#| "[attachments_search placeholder=\"Search by product, category, attachment "
+#| "name\" noresult=\"No matching data found.\"\"]"
+msgid ""
+"[attachments_search placeholder=\"Search by product, category, attachment "
+"name\" noresult=\"No matching data found.\"]"
+msgstr ""
+"[attachments_search placeholder=\"Search by product, category, attachment "
+"name\" noresult=\"No matching data found.\"]"
+
+#: admin/partials/wcpoa-plugin-quick-info.php:56
+msgid ""
+"[display_attachments product_id='18' hide_title='false' "
+"hide_size_label='false' hide_description='false']"
+msgstr ""
+"[display_attachments product_id='18' hide_title='false' "
+"hide_size_label='false' hide_description='false']"
+
+#: admin/partials/header/plugin-header.php:152
+msgid "About"
+msgstr "Um"
+
+#: admin/partials/header/plugin-header.php:160
+msgid "Account"
+msgstr "Konto"
+
+#: woocommerce-product-attachment.php:362
+msgid "Activate Plugin"
+msgstr "Plugin aktivieren"
+
+#: admin/partials/dots-upgrade-dashboard.php:100
+msgid ""
+"Add a promotional video to showcase the product's unique features in a "
+"separate tab."
+msgstr ""
+"Fügen Sie ein Werbevideo hinzu, um die einzigartigen Funktionen des Produkts "
+"in einem separaten Tab zu präsentieren."
+
+#: admin/partials/dots-upgrade-dashboard.php:105
+msgid ""
+"Add a touch of personalization to your attachments by choosing custom icons. "
+"Select from a range of default icons or upload your custom icons."
+msgstr ""
+"Verleihen Sie Ihren Anhängen einen Hauch von Personalisierung, indem Sie "
+"benutzerdefinierte Symbole auswählen. Wählen Sie aus einer Reihe von "
+"Standardsymbolen oder laden Sie Ihre benutzerdefinierten Symbole hoch."
+
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:390
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:784
+#: admin/partials/wcpoa-product-attachment-settings.php:459
+#: admin/partials/wcpoa-product-attachment-settings.php:898
+msgid "Add attachment as an external URL."
+msgstr "Anlage hinzufügen als eine externe URL."
+
+#: admin/partials/wcpoa-plugin-settings-page.php:899
+msgid "Add custom css"
+msgstr "Fügen Sie benutzerdefinierte css"
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:796
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:1037
+#: admin/partials/wcpoa-product-attachment-settings.php:1123
+msgid "Add New Attachment"
+msgstr "Neuen Anhang hinzufügen"
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:502
+#: admin/partials/wcpoa-bulk-attachement-add.php:772
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:632
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:1020
+msgid "Add row"
+msgstr "Zeile hinzufügen"
+
+#: admin/partials/wcpoa-plugin-settings-page.php:520
+#| msgid ""
+#| "Add the name of the admin order attachment title. It will be displayed on "
+#| "the order details page before the admin order attachment list. Default "
+#| "tab name: Admin Attachments. %s."
+msgid ""
+"Add the name of the admin order attachment title. It will be displayed on "
+"the order details page before the admin order attachment list. Default tab "
+"name: Admin Attachments."
+msgstr ""
+"Fügen Sie den Titel des Admin-Bestellanhangs hinzu. Er wird auf der "
+"Bestelldetailseite vor der Liste der Admin-Bestellanhänge angezeigt. "
+"Standard-Registerkartenname: Admin-Anhänge."
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:791
+#| msgid "Add unlimited bulk attachments."
+msgid "Add Unlimited Attachment"
+msgstr "Unbegrenzt Anhänge hinzufügen"
+
+#: admin/partials/wcpoa-plugin-settings-page.php:906
+#| msgid "Add your custom css for our product attachment section. %s."
+msgid "Add your custom css for our product attachment section."
+msgstr ""
+"Fügen Sie Ihr benutzerdefiniertes CSS für unseren Produktanhangbereich hinzu."
+
+#: admin/partials/dots-upgrade-dashboard.php:129
+msgid ""
+"Admin can upload attachments visible to customers in order emails. You can "
+"include crucial documents or discount offers upon purchase completion."
+msgstr ""
+"Der Administrator kann für Kunden sichtbare Anhänge in Bestell-E-Mails "
+"hochladen. Sie können bei Abschluss des Kaufs wichtige Dokumente oder "
+"Rabattangebote beifügen."
+
+#: admin/partials/wcpoa-plugin-settings-page.php:515
+msgid "Admin Order Attachments Title"
+msgstr "Titel der Admin-Bestellungsanhänge"
+
+#: admin/partials/wcpoa-plugin-settings-page.php:501
+msgid "Admin Order Details Page Tab Title"
+msgstr "Admin-Order Details-Seite Registerkarte Titel"
+
+#: admin/partials/dots-upgrade-dashboard.php:133
+msgid ""
+"Admins can upload attachments that customers can access upon purchase "
+"completion."
+msgstr ""
+"Administratoren können Anhänge hochladen, auf die Kunden nach Abschluss des "
+"Kaufs zugreifen können."
+
+#: admin/partials/wcpoa-plugin-settings-page.php:336
+#: admin/partials/wcpoa-plugin-settings-page.php:397
+#: admin/partials/wcpoa-plugin-settings-page.php:458
+msgid "After Order"
+msgstr "Nach Der Bestellung"
+
+#: admin/partials/dots-upgrade-dashboard.php:264
+msgid "Ali Husnain Arshad"
+msgstr "Ali Husnain Arshad"
+
+#: admin/class-woocommerce-product-attachment-admin.php:1306
+msgid "All attachments have been deleted successfully!"
+msgstr "Alle Anhänge wurden erfolgreich gelöscht!"
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:381
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:417
+msgid "All Product"
+msgstr "Alle Produkt"
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:663
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:807
+msgid "All Product "
+msgstr "Alle Produkt "
+
+#: admin/partials/dots-upgrade-dashboard.php:161
+msgid ""
+"Allow customers to access product user guides and warranties from the "
+"download tab for future reference."
+msgstr ""
+"Ermöglichen Sie Kunden den Zugriff auf Produktbenutzerhandbücher und "
+"Garantien über die Registerkarte „Download“, um später darauf zurückgreifen "
+"zu können."
+
+#: admin/partials/dots-upgrade-dashboard.php:124
+msgid ""
+"Allow customers to attach proof of eligibility for discounts or special "
+"offers during checkout."
+msgstr ""
+"Ermöglichen Sie Kunden, beim Bezahlvorgang einen Nachweis über die "
+"Berechtigung für Rabatte oder Sonderangebote beizufügen."
+
+#: admin/partials/dots-upgrade-dashboard.php:123
+msgid ""
+"Allow customers to upload images of custom design preferences when ordering "
+"personalized products."
+msgstr ""
+"Ermöglichen Sie Kunden, bei der Bestellung personalisierter Produkte Bilder "
+"mit individuellen Designpräferenzen hochzuladen."
+
+#: admin/partials/dots-upgrade-dashboard.php:158
+msgid ""
+"Allow easy access to essential files, such as user manuals or product "
+"warranties."
+msgstr ""
+"Ermöglichen Sie den einfachen Zugriff auf wichtige Dateien wie "
+"Benutzerhandbücher oder Produktgarantien."
+
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:497
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:887
+msgid "Apply to selected categories and all its children"
+msgstr "Gelten für ausgewählte Kategorien und alle seine Kinder"
+
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:496
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:886
+msgid "Apply to selected categories only"
+msgstr "Gelten für ausgewählte Kategorien nur"
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:667
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:811
+msgid ""
+"Assign attachment for All products. Also, you can assign attachment for "
+"specific Product, Specific Category or a specific tags"
+msgstr ""
+"Zuweisen-Zubehör für Alle Produkte. Sie können auch zuweisen Anlage für "
+"bestimmte Produkte, Bestimmte Kategorie oder ein bestimmtes tags"
+
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:477
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:868
+msgid "Assignment"
+msgstr "Zuordnung"
+
+#: admin/partials/dots-plugin-setup-wizard.php:93
+msgid "Astra"
+msgstr "Astra"
+
+#: admin/partials/dots-upgrade-dashboard.php:99
+msgid "Attach a helpful style tips and care instructions video for customers."
+msgstr ""
+"Fügen Sie ein hilfreiches Video mit Stiltipps und Pflegehinweisen für Kunden "
+"bei."
+
+#: admin/partials/dots-upgrade-dashboard.php:61
+msgid ""
+"Attach detailed user guides and manuals to help customers understand product "
+"features and functionalities."
+msgstr ""
+"Fügen Sie detaillierte Benutzerhandbücher und Handbücher bei, um Kunden das "
+"Verständnis der Produktmerkmale und -funktionen zu erleichtern."
+
+#: admin/partials/dots-upgrade-dashboard.php:78
+msgid "Attach External URL"
+msgstr "Externe URL anhängen"
+
+#: admin/partials/dots-upgrade-dashboard.php:148
+msgid ""
+"Attach order invoices to \"Order Complete\" emails, allowing customers to "
+"review and track their purchases conveniently."
+msgstr ""
+"Hängen Sie Bestellrechnungen an „Bestellung abgeschlossen“-E-Mails an, damit "
+"Kunden ihre Einkäufe bequem überprüfen und verfolgen können."
+
+#: admin/partials/dots-upgrade-dashboard.php:74
+msgid ""
+"Attach product datasheets in bulk, ensuring customers can access detailed "
+"technical information for informed purchases."
+msgstr ""
+"Hängen Sie Produktdatenblätter in großen Mengen an, um sicherzustellen, dass "
+"Kunden für fundierte Einkäufe Zugriff auf detaillierte technische "
+"Informationen haben."
+
+#: admin/partials/dots-upgrade-dashboard.php:87
+msgid ""
+"Attach the external site's PDF file to help customers understand product "
+"usage better."
+msgstr ""
+"Hängen Sie die PDF-Datei der externen Website an, damit Kunden die "
+"Produktnutzung besser verstehen."
+
+#: admin/partials/dots-upgrade-popup.php:58
+msgid ""
+"Attach unlimited files and import them in bulk using a CSV file, saving you "
+"time and effort."
+msgstr ""
+"Hängen Sie eine unbegrenzte Anzahl von Dateien an und importieren Sie diese "
+"mithilfe einer CSV-Datei in großen Mengen. So sparen Sie Zeit und Mühe."
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:269
+#: admin/partials/wcpoa-bulk-attachement-add.php:557
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:292
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:690
+#: admin/partials/wcpoa-product-attachment-settings.php:290
+#: admin/partials/wcpoa-product-attachment-settings.php:768
+msgid "Attachment"
+msgstr "Anhang"
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:377
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:413
+msgid "Attachment For"
+msgstr "Befestigung Für"
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:659
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:803
+msgid "Attachment For "
+msgstr "Befestigung Für "
+
+#: admin/partials/dots-upgrade-dashboard.php:66
+msgid "Attachment Import"
+msgstr "Anhangimport"
+
+#: admin/partials/wcpoa-plugin-settings-page.php:332
+#: admin/partials/wcpoa-plugin-settings-page.php:393
+#: admin/partials/wcpoa-plugin-settings-page.php:454
+msgid "Attachment List Position on Order Details Page"
+msgstr "Anhang Liste Position auf Auftrag Details Seite"
+
+#: admin/partials/wcpoa-plugin-settings-page.php:626
+msgid "Attachment Setting"
+msgstr "Anlage Einstellung"
+
+#: admin/partials/wcpoa-plugin-settings-page.php:180
+msgid "Attachment setting updated."
+msgstr "Anlage Einstellung aktualisiert."
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:301
+#: admin/partials/wcpoa-bulk-attachement-add.php:588
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:324
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:721
+#: admin/partials/wcpoa-product-attachment-settings.php:314
+#: admin/partials/wcpoa-product-attachment-settings.php:790
+msgid "Attachment Type"
+msgstr "Befestigung Art"
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:391
+#: admin/partials/wcpoa-bulk-attachement-add.php:674
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:507
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:897
+msgid "Attachment Visibility Pages"
+msgstr "Anlage Sichtbarkeit Seiten"
+
+#: admin/partials/wcpoa-plugin-settings-page.php:771
+msgid "Attachments Action"
+msgstr "Anhänge Aktion"
+
+#: admin/partials/wcpoa-plugin-settings-page.php:895
+msgid "Attachments Custom Styles"
+msgstr "Anhänge Benutzerdefinierte Stile"
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:260
+#: admin/partials/wcpoa-bulk-attachement-add.php:548
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:283
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:681
+#: admin/partials/wcpoa-product-attachment-settings.php:278
+#: admin/partials/wcpoa-product-attachment-settings.php:756
+msgid ""
+"Attachments Id used to identify each product attachment.This value is "
+"automatically generated."
+msgstr ""
+"Anlagen-Id identifiziert jedes Produkt Befestigung.Dieser Wert ist "
+"automatisch generiert."
+
+#: admin/partials/dots-upgrade-dashboard.php:153
+msgid "Attachments In Download Tab"
+msgstr "Anhänge im Download-Tab"
+
+#: admin/partials/dots-plugin-setup-wizard.php:103
+msgid "Be our friend on"
+msgstr "Sei unser Freund"
+
+#: admin/partials/wcpoa-plugin-settings-page.php:338
+#: admin/partials/wcpoa-plugin-settings-page.php:399
+#: admin/partials/wcpoa-plugin-settings-page.php:460
+msgid "Before Order"
+msgstr "Vor Auftrag"
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:397
+#: admin/partials/wcpoa-bulk-attachement-add.php:680
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:513
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:903
+#: admin/partials/wcpoa-plugin-settings-page.php:794
+msgid "Both"
+msgstr "Beide"
+
+#: admin/partials/dots-upgrade-dashboard.php:54
+#: admin/partials/header/plugin-header.php:116
+msgid "Bulk Attachment"
+msgstr "Bulk-Anlage"
+
+#: admin/class-woocommerce-product-attachment-admin.php:150
+msgid "Bulk attachment deleted successfully."
+msgstr "Bulk-Anhang erfolgreich gelöscht."
+
+#: admin/class-woocommerce-product-attachment-admin.php:151
+msgid "Bulk attachment imported successfully."
+msgstr "Massenanhang erfolgreich importiert."
+
+#: admin/class-woocommerce-product-attachment-admin.php:152
+msgid "Bulk attachment order changed successfully."
+msgstr "Die Reihenfolge der Massenanhänge wurde erfolgreich geändert."
+
+#: admin/class-woocommerce-product-attachment-admin.php:149
+msgid "Bulk attachment successfully edited."
+msgstr "Bulk-Anhang erfolgreich bearbeitet."
+
+#: admin/class-woocommerce-product-attachment-admin.php:148
+msgid "Bulk attachment successfully saved."
+msgstr "Massenanhang erfolgreich gespeichert."
+
+#: admin/partials/wcpoa-plugin-get-started.php:48
+msgid "Bulk Product Attachment"
+msgstr "Bulk-Produkt-Anlage"
+
+#: admin/class-woocommerce-product-attachment-admin.php:801
+msgid "Bulk Product Attachment Import and Export"
+msgstr "Massenimport und -export von Produktanhängen"
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:446
+#: admin/partials/wcpoa-bulk-attachement-add.php:726
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:563
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:951
+#: admin/partials/wcpoa-product-attachment-settings.php:583
+#: admin/partials/wcpoa-product-attachment-settings.php:1014
+msgid "Cancelled"
+msgstr "Abgesagt"
+
+#: admin/partials/dots-upgrade-dashboard.php:170
+msgid ""
+"Check out the advanced features, simplify product management & reduce "
+"returns by upgrading to premium!"
+msgstr ""
+"Testen Sie die erweiterten Funktionen, vereinfachen Sie die "
+"Produktverwaltung und reduzieren Sie Retouren durch ein Upgrade auf Premium!"
+
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:492
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:882
+msgid "Children categories"
+msgstr "Kinder Kategorien"
+
+#: admin/partials/wcpoa-plugin-settings-page.php:308
+#| msgid ""
+#| "Choose to enable or disable the attachments listing on the order details "
+#| "page. %s."
+msgid ""
+"Choose to enable or disable the attachments listing on the order details "
+"page."
+msgstr ""
+"Wählen Sie, ob Sie die Auflistung der Anhänge auf der Seite mit den "
+"Bestelldetails aktivieren oder deaktivieren möchten."
+
+#: admin/class-woocommerce-product-attachment-admin.php:827
+#: admin/partials/wcpoa-bulk-attachement-add.php:104
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:104
+#: admin/partials/wcpoa-plugin-quick-info.php:29
+msgid "Click here"
+msgstr "Klicken Sie hier"
+
+#: admin/partials/dots-upgrade-dashboard.php:187
+msgid "Close"
+msgstr "Schließen"
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:430
+#: admin/partials/wcpoa-bulk-attachement-add.php:710
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:547
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:935
+#: admin/partials/wcpoa-plugin-settings-page.php:361
+#: admin/partials/wcpoa-plugin-settings-page.php:422
+#: admin/partials/wcpoa-plugin-settings-page.php:483
+#: admin/partials/wcpoa-product-attachment-settings.php:567
+#: admin/partials/wcpoa-product-attachment-settings.php:998
+msgid "Completed"
+msgstr "Abgeschlossen"
+
+#: admin/partials/dots-plugin-setup-wizard.php:30
+#: admin/partials/dots-plugin-setup-wizard.php:58
+#: admin/partials/dots-plugin-setup-wizard.php:71
+#: admin/partials/dots-plugin-setup-wizard.php:116
+msgid "Continue"
+msgstr "Weitermachen"
+
+#: admin/partials/dots-upgrade-dashboard.php:104
+msgid "Custom Icons"
+msgstr "Benutzerdefinierte Symbole"
+
+#: admin/partials/wcpoa-plugin-quick-info.php:54
+msgid "Custom template shortcode"
+msgstr "Benutzerdefinierte shortcode-Vorlage"
+
+#: admin/partials/wcpoa-plugin-settings-page.php:293
+#| msgid ""
+#| "Customize Order Page Tab Title: Displayed on the front end. All "
+#| "attachments will showcase under this tab. Default tab name: Attachment. "
+#| "%s."
+msgid ""
+"Customize Order Page Tab Title: Displayed on the front end. All attachments "
+"will showcase under this tab. Default tab name: Attachment."
+msgstr ""
+"Titel der Registerkarte „Bestellseite anpassen“: Wird im Frontend angezeigt. "
+"Alle Anhänge werden unter dieser Registerkarte angezeigt. Standardname der "
+"Registerkarte: „Anhang“."
+
+#: admin/partials/wcpoa-plugin-settings-page.php:239
+#| msgid ""
+#| "Customize Product Page Tab Title: Displayed on the front end. All "
+#| "attachments will showcase under this tab. Default tab name: Attachment. "
+#| "%s."
+msgid ""
+"Customize Product Page Tab Title: Displayed on the front end. All "
+"attachments will showcase under this tab. Default tab name: Attachment."
+msgstr ""
+"Titel der Registerkarte „Produktseite anpassen“: Wird im Frontend angezeigt. "
+"Alle Anhänge werden unter dieser Registerkarte angezeigt. Standardname der "
+"Registerkarte: Anhang."
+
+#: admin/partials/wcpoa-plugin-settings-page.php:506
+#| msgid ""
+#| "Customize the Admin Order Details Page Tab Title: Displayed on the admin "
+#| "side. Default tab name: Attachment. %s."
+msgid ""
+"Customize the Admin Order Details Page Tab Title: Displayed on the admin "
+"side. Default tab name: Attachment."
+msgstr ""
+"Passen Sie den Registerkartentitel der Admin-Bestelldetailseite an: Wird auf "
+"der Admin-Seite angezeigt. Standard-Registerkartenname: Anhang."
+
+#: admin/partials/dots-upgrade-dashboard.php:141
+msgid "Customized Email Attachments"
+msgstr "Benutzerdefinierte E-Mail-Anhänge"
+
+#: admin/class-woocommerce-product-attachment-admin.php:1590
+msgid "Data has been successfully imported!"
+msgstr "Daten wurden erfolgreich importiert!"
+
+#: admin/partials/wcpoa-plugin-settings-page.php:654
+#: admin/partials/wcpoa-plugin-settings-page.php:744
+#: admin/partials/wcpoa-plugin-settings-page.php:761
+msgid "Default Button"
+msgstr "Default-Taste"
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:213
+#: admin/partials/wcpoa-bulk-attachement-add.php:527
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:112
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:236
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:660
+#: admin/partials/wcpoa-product-attachment-settings.php:233
+#: admin/partials/wcpoa-product-attachment-settings.php:729
+msgid "Delete"
+msgstr "Löschen"
+
+#: admin/class-woocommerce-product-attachment-admin.php:807
+msgid "Delete All Product Attachments"
+msgstr "Alle Produktanhänge löschen"
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:290
+#: admin/partials/wcpoa-bulk-attachement-add.php:578
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:313
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:711
+#: admin/partials/wcpoa-product-attachment-settings.php:301
+#: admin/partials/wcpoa-product-attachment-settings.php:778
+msgid "Description"
+msgstr "Beschreibung"
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:282
+#: admin/partials/wcpoa-bulk-attachement-add.php:570
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:305
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:703
+#: admin/partials/wcpoa-plugin-settings-page.php:305
+#: admin/partials/wcpoa-plugin-settings-page.php:540
+#: admin/partials/wcpoa-plugin-settings-page.php:556
+#: admin/partials/wcpoa-plugin-settings-page.php:575
+#: admin/partials/wcpoa-plugin-settings-page.php:594
+#: admin/partials/wcpoa-plugin-settings-page.php:614
+msgid "Disable"
+msgstr "Deaktivieren"
+
+#: admin/partials/dots-upgrade-dashboard.php:174
+msgid "Discover Our Top Key Features"
+msgstr "Entdecken Sie unsere wichtigsten Funktionen"
+
+#: admin/class-woocommerce-product-attachment-admin.php:766
+#: admin/partials/wcpoa-plugin-settings-page.php:135
+#: admin/partials/wcpoa-plugin-settings-page.php:182
+msgid "Dismiss this notice."
+msgstr "Dismiss this notice."
+
+#: admin/partials/wcpoa-plugin-settings-page.php:354
+#: admin/partials/wcpoa-plugin-settings-page.php:415
+#: admin/partials/wcpoa-plugin-settings-page.php:476
+#| msgid "Display attachment on specific selected order status emails. %s."
+msgid "Display attachment on specific selected order status emails."
+msgstr "Anhang in bestimmten ausgewählten E-Mails zum Bestellstatus anzeigen."
+
+#: admin/partials/dots-upgrade-dashboard.php:92
+msgid ""
+"Display YouTube video links as attachments in a new tab for a better user "
+"experience. Easily set all YouTube video links to open in a new tab."
+msgstr ""
+"Zeigen Sie YouTube-Videolinks als Anhänge in einem neuen Tab an, um die "
+"Benutzererfahrung zu verbessern. Richten Sie ganz einfach alle YouTube-"
+"Videolinks so ein, dass sie in einem neuen Tab geöffnet werden."
+
+#: admin/partials/dots-plugin-setup-wizard.php:91
+msgid "Do the Woo"
+msgstr "Do the Woo"
+
+#: admin/partials/dots-upgrade-dashboard.php:286
+msgid "Do you offer support for the plugin? What’s it like?"
+msgstr "Bieten Sie Support für das Plugin an? Wie sieht dieser aus?"
+
+#: includes/class-woocommerce-product-attachment.php:313
+msgid "Docs"
+msgstr "Dokumente"
+
+#: admin/partials/wcpoa-plugin-quick-info.php:36
+msgid "Documentation"
+msgstr "Dokumentation"
+
+#: admin/partials/dots-plugin-setup-wizard.php:120
+msgid "Done"
+msgstr "Erledigt"
+
+#: admin/partials/wcpoa-plugin-settings-page.php:775
+msgid "Download"
+msgstr "Herunterladen"
+
+#: admin/partials/wcpoa-plugin-settings-page.php:788
+msgid "Download Attachment Option"
+msgstr "Anhangsoption herunterladen"
+
+#: admin/partials/wcpoa-plugin-settings-page.php:792
+msgid "Download By Button"
+msgstr "Per Schaltfläche herunterladen"
+
+#: admin/partials/wcpoa-plugin-settings-page.php:793
+msgid "Download By Link"
+msgstr "Per Link herunterladen"
+
+#: admin/partials/dots-upgrade-dashboard.php:79
+msgid ""
+"Easily add external site URLs as attachments to your product pages. Attach "
+"references like PDF files, YouTube videos, and more for additional info."
+msgstr ""
+"Fügen Sie ganz einfach externe Website-URLs als Anhänge zu Ihren "
+"Produktseiten hinzu. Fügen Sie Referenzen wie PDF-Dateien, YouTube-Videos "
+"und mehr hinzu, um zusätzliche Informationen zu erhalten."
+
+#: admin/partials/dots-upgrade-dashboard.php:58
+msgid ""
+"Easily add general information to products with multiple bulk attachments, "
+"empowering customers with complete details for confident purchases."
+msgstr ""
+"Fügen Sie mit mehreren Massenanhängen ganz einfach allgemeine Informationen "
+"zu Produkten hinzu, um Kunden vollständige Details für sichere Einkäufe zu "
+"bieten."
+
+#: admin/partials/dots-upgrade-dashboard.php:55
+msgid ""
+"Easily attach various general information, such as instructions, "
+"certificates, and user guides, to your products with the flexibility to add "
+"multiple bulk attachments."
+msgstr ""
+"Fügen Sie ganz einfach verschiedene allgemeine Informationen wie Anweisungen,"
+" Zertifikate und Benutzerhandbücher zu Ihren Produkten hinzu und haben Sie "
+"die Flexibilität, mehrere Massenanhänge hinzuzufügen."
+
+#: admin/partials/dots-upgrade-dashboard.php:67
+msgid ""
+"Easily import product attachments in bulk. It provides a convenient bulk "
+"product attachment importer based on the products' SKUs."
+msgstr ""
+"Importieren Sie Produktanhänge ganz einfach in großen Mengen. Es bietet "
+"einen praktischen Importer für Massenproduktanhänge basierend auf den SKUs "
+"der Produkte."
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:97
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:97
+msgid ""
+"Easily manage and create bulk product attachments. Define the attachment's "
+"scope by specifying applicable products, categories, tags, and attributes."
+msgstr ""
+"Verwalten und erstellen Sie mühelos Massenproduktanhänge. Definieren Sie den "
+"Umfang des Anhangs, indem Sie anwendbare Produkte, Kategorien, Tags und "
+"Attribute angeben."
+
+#: admin/partials/wcpoa-product-attachment-settings.php:119
+msgid "Easily manage and create multiple attachments for this product. "
+msgstr ""
+"Verwalten und erstellen Sie einfach mehrere Anhänge für dieses Produkt."
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:212
+#: admin/partials/wcpoa-bulk-attachement-add.php:526
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:235
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:659
+#: admin/partials/wcpoa-product-attachment-settings.php:231
+#: admin/partials/wcpoa-product-attachment-settings.php:727
+msgid "Edit"
+msgstr "Bearbeiten"
+
+#: admin/partials/dots-upgrade-dashboard.php:142
+msgid ""
+"Effortlessly attach files to specific status-based emails, providing "
+"customers with streamlined visibility and relevant information based on "
+"their order status."
+msgstr ""
+"Hängen Sie Dateien mühelos an bestimmte statusbasierte E-Mails an und bieten "
+"Sie Kunden so eine optimierte Sichtbarkeit und relevante Informationen "
+"basierend auf ihrem Bestellstatus."
+
+#: admin/partials/dots-upgrade-dashboard.php:70
+msgid ""
+"Effortlessly import product attachments in bulk using our convenient bulk "
+"product attachment importer, making it easy to manage attachments for "
+"multiple products at once."
+msgstr ""
+"Importieren Sie Produktanhänge mühelos in großen Mengen mit unserem "
+"praktischen Importer für Massenproduktanhänge, sodass Sie Anhänge für "
+"mehrere Produkte problemlos gleichzeitig verwalten können."
+
+#: admin/partials/dots-plugin-setup-wizard.php:27
+msgid ""
+"Elevate the customer experience with WooCommerce Product Attachment by "
+"offering downloadable files like user guides, certificates, warranty cards, "
+"documents, and more."
+msgstr ""
+"Steigern Sie das Kundenerlebnis mit WooCommerce Product Attachment, indem "
+"Sie herunterladbare Dateien wie Benutzerhandbücher, Zertifikate, "
+"Garantiekarten, Dokumente und mehr anbieten."
+
+#: admin/partials/dots-upgrade-dashboard.php:120
+msgid ""
+"Empower your customers to upload files during checkout, making it convenient "
+"for them to include screenshots, images, or essential documents such as "
+"licenses and prescriptions."
+msgstr ""
+"Ermöglichen Sie Ihren Kunden, während des Bezahlvorgangs Dateien hochzuladen,"
+" sodass sie bequem Screenshots, Bilder oder wichtige Dokumente wie Lizenzen "
+"und Rezepte hinzufügen können."
+
+#: admin/partials/wcpoa-plugin-quick-info.php:57
+msgid "Empty product id will take default product."
+msgstr "Leeres Produkt-id wird nehmen Sie Standard-Produkt."
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:281
+#: admin/partials/wcpoa-bulk-attachement-add.php:569
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:304
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:702
+#: admin/partials/wcpoa-plugin-settings-page.php:303
+#: admin/partials/wcpoa-plugin-settings-page.php:538
+#: admin/partials/wcpoa-plugin-settings-page.php:554
+#: admin/partials/wcpoa-plugin-settings-page.php:573
+#: admin/partials/wcpoa-plugin-settings-page.php:591
+#: admin/partials/wcpoa-plugin-settings-page.php:611
+msgid "Enable"
+msgstr "Aktivieren"
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:285
+#: admin/partials/wcpoa-bulk-attachement-add.php:573
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:308
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:706
+msgid ""
+"Enable or Disable attachment using this option (This attachment will be "
+"visible to customers only if it is enabled)."
+msgstr ""
+"Aktivieren oder Deaktivieren Sie die Anlage mit dieser option (in Diesem "
+"Anhang werden für Kunden sichtbar, nur wenn es aktiviert ist)."
+
+#: admin/partials/dots-upgrade-dashboard.php:162
+msgid ""
+"Enable quick access to digital certificates and licenses for customers in "
+"the download tab."
+msgstr ""
+"Ermöglichen Sie Kunden im Download-Tab den schnellen Zugriff auf digitale "
+"Zertifikate und Lizenzen."
+
+#: admin/partials/dots-upgrade-dashboard.php:82
+msgid "Enable the attachment of external site URLs to your product pages."
+msgstr ""
+"Aktivieren Sie das Anhängen externer Website-URLs an Ihre Produktseiten."
+
+#: admin/partials/wcpoa-plugin-settings-page.php:820
+#| msgid ""
+#| "Enable the attachment tab to be selected by default in the first position "
+#| "on the product page. %s."
+msgid ""
+"Enable the attachment tab to be selected by default in the first position on "
+"the product page."
+msgstr ""
+"Aktivieren Sie die Registerkarte „Anhang“, damit sie standardmäßig an der "
+"ersten Position auf der Produktseite ausgewählt wird."
+
+#: admin/partials/dots-upgrade-dashboard.php:154
+msgid ""
+"Enable the display of attachments in the download tab of your customers' "
+"store accounts, providing easy access for multiple viewings."
+msgstr ""
+"Aktivieren Sie die Anzeige von Anhängen im Download-Tab der Shop-Konten "
+"Ihrer Kunden und ermöglichen Sie so einen einfachen Zugriff für mehrere "
+"Anzeigen."
+
+#: admin/partials/dots-upgrade-dashboard.php:117
+msgid ""
+"Enable users to upload files during checkout, allowing them to add "
+"screenshots, pictures, or important documents like licenses or prescriptions."
+msgstr ""
+"Ermöglichen Sie Benutzern das Hochladen von Dateien während des "
+"Bezahlvorgangs, sodass sie Screenshots, Bilder oder wichtige Dokumente wie "
+"Lizenzen oder Rezepte hinzufügen können."
+
+#: admin/partials/wcpoa-plugin-quick-info.php:44
+msgid "English, Spanish"
+msgstr "Englisch, Spanisch"
+
+#: admin/partials/dots-upgrade-dashboard.php:157
+msgid ""
+"Enhance customer convenience by displaying attachments in the download tab "
+"of their store accounts."
+msgstr ""
+"Erhöhen Sie den Kundenkomfort, indem Sie Anhänge im Download-Tab ihrer Shop-"
+"Konten anzeigen."
+
+#: admin/partials/dots-upgrade-dashboard.php:132
+msgid ""
+"Enhance order communication by attaching important documents or exclusive "
+"offers to order completion emails."
+msgstr ""
+"Verbessern Sie die Bestellkommunikation, indem Sie wichtige Dokumente oder "
+"exklusive Angebote an E-Mails zum Bestellabschluss anhängen."
+
+#: admin/partials/dots-upgrade-dashboard.php:145
+msgid ""
+"Enhance order transparency and simplify customer communication by providing "
+"relevant information, such as invoices or shipping details, based on their "
+"order status."
+msgstr ""
+"Erhöhen Sie die Bestelltransparenz und vereinfachen Sie die "
+"Kundenkommunikation, indem Sie basierend auf dem Bestellstatus relevante "
+"Informationen wie Rechnungen oder Versanddetails bereitstellen."
+
+#: admin/partials/dots-upgrade-dashboard.php:62
+msgid ""
+"Enhance product transparency by attaching relevant instructions and warranty "
+"details for informed purchases."
+msgstr ""
+"Erhöhen Sie die Produkttransparenz, indem Sie relevante Anweisungen und "
+"Garantiedetails für informierte Einkäufe beifügen."
+
+#: admin/partials/wcpoa-plugin-get-started.php:37
+msgid ""
+"Enhance your customer experience of product pages with downloadable files, "
+"such as technical descriptions, certificates, and licenses, user guides, and "
+"manuals, etc. A plugin will help you to attach/ upload any kind of files "
+"(doc, jpg, videos, pdf) for a customer orders."
+msgstr ""
+"Verbessern Sie Ihre customer experience der Produkt Seiten Download-Dateien, "
+"wie technische Beschreibungen, Zertifikate und Lizenzen, Handbücher und "
+"Handbücher, etc. Ein plugin wird Ihnen helfen, attach/ upload jede Art von "
+"Dateien (doc, jpg, videos, pdf-Datei) für einen Kunden Aufträge."
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:294
+#: admin/partials/wcpoa-bulk-attachement-add.php:581
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:317
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:714
+#: admin/partials/wcpoa-product-attachment-settings.php:304
+#: admin/partials/wcpoa-product-attachment-settings.php:781
+msgid "Enter a description"
+msgstr "Geben Sie eine Beschreibung ein"
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:271
+#: admin/partials/wcpoa-bulk-attachement-add.php:559
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:294
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:692
+#: admin/partials/wcpoa-product-attachment-settings.php:293
+#: admin/partials/wcpoa-product-attachment-settings.php:771
+#| msgid ""
+#| "Add a name for the attachment. It will be displayed on the front end next "
+#| "download/view button."
+msgid ""
+"Enter a name for the attachment. It will be displayed on the front end next "
+"to the download/view button."
+msgstr ""
+"Geben Sie einen Namen für den Anhang ein. Es wird im Frontend neben der "
+"Schaltfläche \"Herunterladen/Ansehen\" angezeigt."
+
+#: admin/class-woocommerce-product-attachment-admin.php:1401
+msgid "Error writing CSV file."
+msgstr "Fehler beim Schreiben der CSV-Datei."
+
+#: admin/partials/dots-upgrade-dashboard.php:262
+msgid "Excelent Plugin, Fantastic Support"
+msgstr "Ausgezeichnetes Plugin, fantastischer Support"
+
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:484
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:874
+#| msgid "Except the selected item(s)/category(ies)/tag(s)"
+msgid "Except the selected item(s)/category(ies)/tag(s)/attribute(s)"
+msgstr "Außer den ausgewählten Artikeln/Kategorien/Tags/Attributen"
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:134
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:143
+#: admin/partials/wcpoa-product-attachment-settings.php:142
+msgid "Expire"
+msgstr "Verfallen"
+
+#: public/partials/wcpoa-download-tab-attachments.php:122
+#: public/partials/wcpoa-download-tab-attachments.php:143
+#: public/partials/wcpoa-download-tab-attachments.php:217
+#: public/partials/wcpoa-download-tab-attachments.php:237
+#: public/partials/wcpoa-download-tab-attachments.php:352
+#: public/partials/wcpoa-download-tab-attachments.php:399
+#: public/partials/wcpoa-download-tab-attachments.php:503
+#: public/partials/wcpoa-download-tab-attachments.php:523
+#: public/partials/wcpoa-download-tab-attachments.php:598
+#: public/partials/wcpoa-download-tab-attachments.php:618
+#: public/partials/wcpoa-download-tab-attachments.php:732
+#: public/partials/wcpoa-download-tab-attachments.php:776
+#: public/partials/wcpoa-download-tab-attachments.php:974
+#: public/partials/wcpoa-download-tab-attachments.php:1020
+msgid "Expired"
+msgstr "Abgelaufen"
+
+#: admin/class-woocommerce-product-attachment-admin.php:848
+#: admin/partials/wcpoa-bulk-attachement-add.php:113
+msgid "Export"
+msgstr "Export"
+
+#: admin/class-woocommerce-product-attachment-admin.php:840
+msgid "Export Attachments"
+msgstr "Anhänge exportieren"
+
+#: admin/class-woocommerce-product-attachment-admin.php:846
+msgid ""
+"Exporting the attachments will generate a CSV file containing all products "
+"that have attachments, including their SKUs and associated file details."
+msgstr ""
+"Durch den Export der Anhänge wird eine CSV-Datei generiert, die alle "
+"Produkte mit Anhängen enthält, einschließlich ihrer SKUs und zugehörigen "
+"Dateidetails."
+
+#: admin/partials/wcpoa-plugin-settings-page.php:91
+msgid "Extension not allowed, please choose a JPEG or PNG file."
+msgstr "Erweiterung nicht erlaubt, bitte wählen Sie eine JPEG-oder PNG-Datei."
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:224
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:247
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:330
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:385
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:727
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:779
+#: admin/partials/wcpoa-product-attachment-settings.php:244
+#: admin/partials/wcpoa-product-attachment-settings.php:330
+#: admin/partials/wcpoa-product-attachment-settings.php:451
+#: admin/partials/wcpoa-product-attachment-settings.php:801
+#: admin/partials/wcpoa-product-attachment-settings.php:890
+msgid "External URL"
+msgstr "Externe URL"
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:307
+#: admin/partials/wcpoa-bulk-attachement-add.php:594
+#: admin/partials/wcpoa-product-attachment-settings.php:340
+#: admin/partials/wcpoa-product-attachment-settings.php:351
+#: admin/partials/wcpoa-product-attachment-settings.php:809
+#: admin/partials/wcpoa-product-attachment-settings.php:819
+msgid "External URL 🔒"
+msgstr "Externe URL 🔒"
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:450
+#: admin/partials/wcpoa-bulk-attachement-add.php:730
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:567
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:955
+#: admin/partials/wcpoa-product-attachment-settings.php:587
+#: admin/partials/wcpoa-product-attachment-settings.php:1018
+msgid "Failed"
+msgstr "Fehlgeschlagen"
+
+#: admin/partials/dots-upgrade-dashboard.php:282
+msgid "FAQs"
+msgstr "FAQs"
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:333
+#: admin/partials/wcpoa-bulk-attachement-add.php:620
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:357
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:753
+#: admin/partials/wcpoa-product-attachment-settings.php:398
+msgid "File name"
+msgstr "Dateiname"
+
+#: admin/partials/wcpoa-product-attachment-settings.php:856
+msgid "File name:"
+msgstr "Datei-name:"
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:337
+#: admin/partials/wcpoa-bulk-attachement-add.php:624
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:361
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:757
+#: admin/partials/wcpoa-product-attachment-settings.php:404
+msgid "File size"
+msgstr "Dateigröße"
+
+#: admin/partials/wcpoa-plugin-settings-page.php:96
+msgid "File size must be excately 2 MB"
+msgstr "Datei Größe muss excately 2 MB"
+
+#: admin/partials/wcpoa-product-attachment-settings.php:860
+msgid "File size:"
+msgstr "Dateigröße:"
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:306
+#: admin/partials/wcpoa-bulk-attachement-add.php:593
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:329
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:726
+#: admin/partials/wcpoa-product-attachment-settings.php:325
+#: admin/partials/wcpoa-product-attachment-settings.php:337
+#: admin/partials/wcpoa-product-attachment-settings.php:348
+#: admin/partials/wcpoa-product-attachment-settings.php:799
+#: admin/partials/wcpoa-product-attachment-settings.php:807
+#: admin/partials/wcpoa-product-attachment-settings.php:817
+msgid "File Upload"
+msgstr "Datei-Upload"
+
+#: admin/partials/wcpoa-product-attachment-settings.php:842
+msgid "File value is required."
+msgstr "Datei-Wert ist erforderlich."
+
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:482
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:872
+msgid "For all selected item"
+msgstr "Für alle selektierten posten"
+
+#: admin/partials/wcpoa-plugin-settings-page.php:234
+msgid "Frontend Product Page Tab Title"
+msgstr "Frontend-Produkt-Seite, Registerkarte Titel"
+
+#: admin/partials/wcpoa-plugin-settings-page.php:230
+msgid "FRONTEND: Product Page"
+msgstr "FRONTEND: Produkt-Seite"
+
+#: admin/partials/dots-plugin-setup-wizard.php:41
+msgid ""
+"Get improved features and faster fixes by sharing non-sensitive data via "
+"usage-tracking. This will help us make the plugin more compatible with your "
+"site. No personal data is tracked or stored."
+msgstr ""
+"Erhalten Sie verbesserte Funktionen und schnellere Lösungen, indem Sie nicht "
+"vertrauliche Daten über die Nutzungsverfolgung weitergeben. Dies wird uns "
+"helfen, das Plugin besser mit Ihrer Website kompatibel zu machen. Es werden "
+"keine personenbezogenen Daten erfasst oder gespeichert."
+
+#: admin/partials/header/plugin-header.php:133
+msgid "Get Premium"
+msgstr "Premium bekommen"
+
+#: admin/partials/dots-upgrade-dashboard.php:248
+#: admin/partials/dots-upgrade-dashboard.php:336
+msgid "Get The Premium Version"
+msgstr "Holen Sie sich die Premium-Version"
+
+#: admin/partials/wcpoa-plugin-get-started.php:32
+msgid "Getting Started"
+msgstr "Erste Schritte"
+
+#: admin/partials/wcpoa-plugin-settings-page.php:806
+msgid "Global Default Setting"
+msgstr "Globale Standardeinstellung"
+
+#: admin/partials/header/plugin-header.php:115
+msgid "Global Settings"
+msgstr "Globale Einstellungen"
+
+#: admin/partials/dots-upgrade-dashboard.php:245
+msgid "Great for website owners with a single WooCommerce Store"
+msgstr "Ideal für Websitebesitzer mit einem einzelnen WooCommerce-Store"
+
+#: admin/partials/wcpoa-plugin-settings-page.php:261
+msgid "Guest / Not logged In"
+msgstr "Gast / Nicht angemeldet"
+
+#: admin/partials/header/plugin-header.php:89
+msgid "Help"
+msgstr "Hilfe"
+
+#: admin/partials/wcpoa-plugin-quick-info.php:32
+msgid "Help & Support"
+msgstr "Hilfe & Support"
+
+#: admin/partials/dots-plugin-setup-wizard.php:40
+msgid "Help us build a better \"Product Attachment\" Plugin!"
+msgstr "Helfen Sie uns, ein besseres \"Produktanhang\" Plugin zu entwickeln!"
+
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:623
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:1011
+#: admin/partials/wcpoa-product-attachment-settings.php:686
+#: admin/partials/wcpoa-product-attachment-settings.php:1104
+msgid "Hours"
+msgstr "Stunden"
+
+#: admin/partials/dots-upgrade-dashboard.php:263
+msgid ""
+"I chose this plugin over others for its fantastic support. The team assisted "
+"me with customization and even provided free services upon request. Highly "
+"recommended!"
+msgstr ""
+"Ich habe dieses Plugin anderen vorgezogen, weil es einen fantastischen "
+"Support bietet. Das Team hat mich bei der Anpassung unterstützt und auf "
+"Anfrage sogar kostenlose Dienste bereitgestellt. Sehr empfehlenswert!"
+
+#: admin/partials/dots-upgrade-dashboard.php:319
+msgid "I have more questions…"
+msgstr "Ich habe weitere Fragen…"
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:255
+#: admin/partials/wcpoa-bulk-attachement-add.php:542
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:278
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:675
+#: admin/partials/wcpoa-product-attachment-settings.php:269
+#: admin/partials/wcpoa-product-attachment-settings.php:748
+msgid "Id"
+msgstr "Id"
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:484
+#: admin/partials/wcpoa-bulk-attachement-add.php:764
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:601
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:989
+#: admin/partials/wcpoa-product-attachment-settings.php:649
+#: admin/partials/wcpoa-product-attachment-settings.php:1071
+msgid ""
+"If an order is placed after the selected date, the attachments will be no "
+"longer visible for download. ( Date format: yy/mm/dd )"
+msgstr ""
+"Wenn eine Bestellung aufgegeben wird, die nach dem ausgewählten Datum, die "
+"Anlagen nicht mehr sichtbar zum download. ( Date format: yy/mm/dd )"
+
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:500
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:890
+msgid ""
+"If at least one category has been selected, you can decide to apply the "
+"scheduling rule also to children categories items."
+msgstr ""
+"Wenn Sie mindestens eine Kategorie ausgewählt wurde, können Sie beschließen, "
+"die scheduling-Regel auch für Kinder Kategorien items."
+
+#: admin/partials/wcpoa-plugin-settings-page.php:657
+#: admin/partials/wcpoa-plugin-settings-page.php:747
+#: admin/partials/wcpoa-plugin-settings-page.php:764
+#| msgid ""
+#| "If no file icon selected then it will show the default attachment type. "
+#| "%s."
+msgid "If no file icon selected then it will show the default attachment type."
+msgstr ""
+"Wenn kein Dateisymbol ausgewählt ist, wird der Standardanhangtyp angezeigt."
+
+#: admin/class-woocommerce-product-attachment-admin.php:836
+#: admin/partials/wcpoa-bulk-attachement-add.php:112
+msgid "Import"
+msgstr "Importieren"
+
+#: admin/class-woocommerce-product-attachment-admin.php:817
+#| msgid ""
+#| "Import product attachments in bulk using product SKUs. Ensure your "
+#| "products have SKUs and upload a CSV file for import. Imported attachments "
+#| "will be added to the corresponding single-product pages based on SKUs. "
+msgid ""
+"Import and Export product attachments in bulk using product SKUs. Ensure "
+"your products have SKUs and upload a CSV file for import. Imported "
+"attachments will be added to the corresponding single-product pages based on "
+"SKUs. "
+msgstr ""
+"Importieren und exportieren Sie Produktanhänge in großen Mengen anhand von "
+"Produkt-SKUs. Stellen Sie sicher, dass Ihre Produkte über SKUs verfügen, und "
+"laden Sie eine CSV-Datei für den Import hoch. Importierte Anhänge werden "
+"basierend auf den SKUs den entsprechenden Einzelproduktseiten hinzugefügt."
+
+#: admin/class-woocommerce-product-attachment-admin.php:820
+msgid "Import Attachments"
+msgstr "Anhänge importieren"
+
+#: admin/class-woocommerce-product-attachment-admin.php:1585
+msgid ""
+"Import process completed! Some product SKUs are not match with product list."
+msgstr ""
+"Importvorgang abgeschlossen! Einige Produkt-SKUs stimmen nicht mit der "
+"Produktliste überein."
+
+#: admin/partials/dots-upgrade-dashboard.php:73
+#| msgid ""
+#| "Import user manuals for products with related SKUs for efficient "
+#| "documentation management."
+msgid ""
+"Import return and exchange policies for products with related SKUs for "
+"efficient documentation management."
+msgstr ""
+"Importieren Sie Rückgabe- und Umtauschrichtlinien für Produkte mit "
+"zugehörigen SKUs für eine effiziente Dokumentationsverwaltung."
+
+#: admin/partials/dots-upgrade-dashboard.php:95
+msgid ""
+"Improve the user experience by displaying YouTube video links as attachments "
+"in a new tab."
+msgstr ""
+"Verbessern Sie das Benutzererlebnis, indem Sie YouTube-Videolinks als "
+"Anhänge in einem neuen Tab anzeigen."
+
+#: admin/partials/wcpoa-product-attachment-settings.php:535
+#: admin/partials/wcpoa-product-attachment-settings.php:978
+msgid ""
+"In case of variable product, you can enable attachments only for specific "
+"variants."
+msgstr ""
+"Bei variablen Produkten können Sie Anhänge nur für bestimmte Varianten "
+"aktivieren."
+
+#: admin/partials/dots-upgrade-dashboard.php:86
+msgid ""
+"Include a YouTube video demonstration to showcase product features and "
+"benefits."
+msgstr ""
+"Fügen Sie eine YouTube-Videodemonstration hinzu, um Produktfunktionen und -"
+"vorteile zu demonstrieren."
+
+#: admin/partials/dots-upgrade-dashboard.php:137
+msgid ""
+"Include warranty information and product care instructions as attachments in "
+"order emails."
+msgstr ""
+"Fügen Sie Garantieinformationen und Produktpflegeanweisungen als Anhänge in "
+"Bestell-E-Mails ein."
+
+#: admin/partials/wcpoa-plugin-quick-info.php:24
+msgid "Installed Version"
+msgstr "Installierte Version"
+
+#: admin/partials/wcpoa-plugin-quick-info.php:12
+msgid "Introduction"
+msgstr "Einführung"
+
+#: public/class-woocommerce-product-attachment-public.php:550
+#: public/class-woocommerce-product-attachment-public.php:1111
+msgid "Invalid URL"
+msgstr "ungültige URL"
+
+#: admin/partials/dots-upgrade-dashboard.php:293
+msgid "knowledge base"
+msgstr "Wissensbasis"
+
+#: admin/partials/dots-plugin-setup-wizard.php:88
+msgid "LearnWoo"
+msgstr "LearnWoo"
+
+#: admin/partials/header/plugin-header.php:124
+msgid "License"
+msgstr "Lizenz"
+
+#: admin/partials/wcpoa-plugin-quick-info.php:28
+msgid "License & Terms of use"
+msgstr "Lizenz - & Nutzungsbedingungen"
+
+#: admin/partials/wcpoa-plugin-quick-info.php:43
+msgid "Localization"
+msgstr "Lokalisierung"
+
+#: admin/partials/dots-plugin-setup-wizard.php:95
+msgid "Medium"
+msgstr "Medium"
+
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:622
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:1010
+#: admin/partials/wcpoa-product-attachment-settings.php:683
+#: admin/partials/wcpoa-product-attachment-settings.php:1102
+msgid "Minutes"
+msgstr "Minuten"
+
+#: admin/partials/dots-upgrade-dashboard.php:239
+msgid "month"
+msgstr "month"
+
+#: admin/partials/header/plugin-header.php:96
+#: admin/partials/wcpoa-plugin-settings-page.php:530
+msgid "My Account"
+msgstr "Mein Konto"
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:125
+#: admin/partials/wcpoa-bulk-attachement-add.php:266
+#: admin/partials/wcpoa-bulk-attachement-add.php:554
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:134
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:289
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:687
+#: admin/partials/wcpoa-product-attachment-settings.php:132
+#: admin/partials/wcpoa-product-attachment-settings.php:286
+#: admin/partials/wcpoa-product-attachment-settings.php:764
+msgid "Name"
+msgstr "Name"
+
+#: admin/partials/dots-plugin-setup-wizard.php:48
+msgid "Never miss an important update"
+msgstr "Verpassen Sie nie wieder ein wichtiges Update"
+
+#: admin/class-woocommerce-product-attachment-admin.php:147
+msgid "New bulk attachment successfully inserted."
+msgstr "Neuer Bulk-Anhang erfolgreich eingefügt."
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:243
+#: admin/partials/wcpoa-bulk-attachement-add.php:366
+#: admin/partials/wcpoa-bulk-attachement-add.php:411
+#: admin/partials/wcpoa-bulk-attachement-add.php:466
+#: admin/partials/wcpoa-bulk-attachement-add.php:649
+#: admin/partials/wcpoa-bulk-attachement-add.php:693
+#: admin/partials/wcpoa-bulk-attachement-add.php:746
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:266
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:402
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:528
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:583
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:794
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:917
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:971
+#: admin/partials/wcpoa-plugin-settings-page.php:323
+#: admin/partials/wcpoa-plugin-settings-page.php:384
+#: admin/partials/wcpoa-plugin-settings-page.php:445
+#: admin/partials/wcpoa-plugin-settings-page.php:636
+#: admin/partials/wcpoa-plugin-settings-page.php:817
+#: admin/partials/wcpoa-plugin-settings-page.php:834
+#: admin/partials/wcpoa-plugin-settings-page.php:853
+#: admin/partials/wcpoa-plugin-settings-page.php:882
+#: admin/partials/wcpoa-product-attachment-settings.php:251
+#: admin/partials/wcpoa-product-attachment-settings.php:258
+#: admin/partials/wcpoa-product-attachment-settings.php:473
+#: admin/partials/wcpoa-product-attachment-settings.php:497
+#: admin/partials/wcpoa-product-attachment-settings.php:514
+#: admin/partials/wcpoa-product-attachment-settings.php:606
+#: admin/partials/wcpoa-product-attachment-settings.php:912
+#: admin/partials/wcpoa-product-attachment-settings.php:932
+#: admin/partials/wcpoa-product-attachment-settings.php:950
+#: admin/partials/wcpoa-product-attachment-settings.php:1035
+msgid "No"
+msgstr "Keine"
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:513
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:643
+msgid "No Attachment Found !"
+msgstr "Keine Anlage Gefunden !"
+
+#: admin/class-woocommerce-product-attachment-admin.php:1311
+msgid "No Attachment Found in all Products!"
+msgstr "In keinem der Produkte wurde ein Anhang gefunden!"
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:524
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:657
+#: admin/partials/wcpoa-product-attachment-settings.php:724
+msgid "No Attachment Name"
+msgstr "Kein Name Der Anlage"
+
+#: admin/class-woocommerce-product-attachment-admin.php:1406
+msgid "No attachments found for export!"
+msgstr "Keine Anhänge zum Exportieren gefunden!"
+
+#: admin/partials/wcpoa-product-attachment-settings.php:433
+msgid "No file selected"
+msgstr "Keine Datei ausgewählt"
+
+#: admin/partials/wcpoa-product-attachment-settings.php:874
+msgid "No file selected "
+msgstr "Keine Datei ausgewählt "
+
+#: admin/partials/dots-upgrade-dashboard.php:325
+msgid "No problem, we’re happy to help! Please reach out at %s."
+msgstr "Kein Problem, wir helfen Ihnen gerne! Wenden Sie sich bitte an %s."
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:122
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:131
+#: admin/partials/wcpoa-product-attachment-settings.php:129
+msgid "No."
+msgstr "Nein."
+
+#: admin/partials/wcpoa-plugin-settings-page.php:696
+msgid "None"
+msgstr "Keiner"
+
+#: admin/partials/wcpoa-plugin-quick-info.php:57
+msgid "Note:"
+msgstr "Hinweis:"
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:434
+#: admin/partials/wcpoa-bulk-attachement-add.php:714
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:551
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:939
+#: admin/partials/wcpoa-plugin-settings-page.php:365
+#: admin/partials/wcpoa-plugin-settings-page.php:426
+#: admin/partials/wcpoa-plugin-settings-page.php:487
+#: admin/partials/wcpoa-product-attachment-settings.php:571
+#: admin/partials/wcpoa-product-attachment-settings.php:1002
+msgid "On Hold"
+msgstr "In Wartestellung"
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:360
+#: admin/partials/wcpoa-bulk-attachement-add.php:644
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:396
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:789
+#: admin/partials/wcpoa-product-attachment-settings.php:467
+#: admin/partials/wcpoa-product-attachment-settings.php:907
+msgid "Open in new window"
+msgstr "In neuem Fenster öffnen"
+
+#: admin/partials/dots-plugin-setup-wizard.php:49
+msgid ""
+"Opt-in to get email notifications for security & feature updates and to "
+"share some important WooCommerce updates. This will help us make the plugin "
+"more compatible with your version and better at doing what you need it to. "
+"No personal data is tracked or stored."
+msgstr ""
+"Melden Sie sich an, um E-Mail-Benachrichtigungen zu Sicherheits- und "
+"Funktionsupdates zu erhalten und einige wichtige WooCommerce-Updates zu "
+"teilen. Dies wird uns dabei helfen, das Plugin besser mit Ihrer Version "
+"kompatibel zu machen und es besser in der Lage zu machen, das zu tun, was "
+"Sie brauchen. Es werden keine personenbezogenen Daten erfasst oder "
+"gespeichert."
+
+#: public/partials/wcpoa-download-tab-attachments.php:124
+#: public/partials/wcpoa-download-tab-attachments.php:145
+#: public/partials/wcpoa-download-tab-attachments.php:169
+#: public/partials/wcpoa-download-tab-attachments.php:189
+#: public/partials/wcpoa-download-tab-attachments.php:219
+#: public/partials/wcpoa-download-tab-attachments.php:239
+#: public/partials/wcpoa-download-tab-attachments.php:263
+#: public/partials/wcpoa-download-tab-attachments.php:283
+#: public/partials/wcpoa-download-tab-attachments.php:308
+#: public/partials/wcpoa-download-tab-attachments.php:328
+#: public/partials/wcpoa-download-tab-attachments.php:354
+#: public/partials/wcpoa-download-tab-attachments.php:376
+#: public/partials/wcpoa-download-tab-attachments.php:401
+#: public/partials/wcpoa-download-tab-attachments.php:421
+#: public/partials/wcpoa-download-tab-attachments.php:442
+#: public/partials/wcpoa-download-tab-attachments.php:505
+#: public/partials/wcpoa-download-tab-attachments.php:525
+#: public/partials/wcpoa-download-tab-attachments.php:550
+#: public/partials/wcpoa-download-tab-attachments.php:570
+#: public/partials/wcpoa-download-tab-attachments.php:600
+#: public/partials/wcpoa-download-tab-attachments.php:620
+#: public/partials/wcpoa-download-tab-attachments.php:644
+#: public/partials/wcpoa-download-tab-attachments.php:664
+#: public/partials/wcpoa-download-tab-attachments.php:689
+#: public/partials/wcpoa-download-tab-attachments.php:709
+#: public/partials/wcpoa-download-tab-attachments.php:734
+#: public/partials/wcpoa-download-tab-attachments.php:754
+#: public/partials/wcpoa-download-tab-attachments.php:778
+#: public/partials/wcpoa-download-tab-attachments.php:798
+#: public/partials/wcpoa-download-tab-attachments.php:819
+#: public/partials/wcpoa-download-tab-attachments.php:976
+#: public/partials/wcpoa-download-tab-attachments.php:996
+#: public/partials/wcpoa-download-tab-attachments.php:1022
+#: public/partials/wcpoa-download-tab-attachments.php:1043
+#: public/partials/wcpoa-download-tab-attachments.php:1064
+#: public/partials/wcpoa-download-tab-attachments.php:1105
+#: public/partials/wcpoa-download-tab-attachments.php:1142
+msgid "Order #%s"
+msgstr "Befehl #%s"
+
+#: admin/partials/wcpoa-plugin-settings-page.php:284
+msgid "Order Attachment Setting"
+msgstr "Einstellung der Auftragsanhänge"
+
+#: admin/partials/dots-upgrade-dashboard.php:128
+msgid "Order Attachments"
+msgstr "Bestellanhänge"
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:230
+#: admin/partials/wcpoa-bulk-attachement-add.php:395
+#: admin/partials/wcpoa-bulk-attachement-add.php:678
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:253
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:511
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:901
+msgid "Order Details Page"
+msgstr "Bestelldetails Seite"
+
+#: admin/partials/wcpoa-plugin-settings-page.php:288
+msgid "Order Details Page Tab Title"
+msgstr "Titel der Registerkarte Bestelldetails"
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:423
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:540
+msgid "Order Status"
+msgstr "Bestellstatus"
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:703
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:928
+#: admin/partials/wcpoa-product-attachment-settings.php:557
+#: admin/partials/wcpoa-product-attachment-settings.php:989
+msgid "Order status"
+msgstr "Bestellstatus"
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:234
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:257
+msgid "Order/ Product Details Page"
+msgstr "Bestellung/ Produkt Details Seite"
+
+#: admin/partials/dots-plugin-setup-wizard.php:96
+msgid "Others"
+msgstr "Others"
+
+#: admin/partials/dots-upgrade-dashboard.php:240
+msgid "Pay $%s today. Renews in 12 months."
+msgstr "Zahlen Sie heute $%s. Verlängert sich in 12 Monaten."
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:438
+#: admin/partials/wcpoa-bulk-attachement-add.php:718
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:555
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:943
+#: admin/partials/wcpoa-product-attachment-settings.php:575
+#: admin/partials/wcpoa-product-attachment-settings.php:1006
+msgid "Pending payment"
+msgstr "Ausstehende Zahlung"
+
+#: admin/partials/dots-upgrade-dashboard.php:233
+msgid "Personal"
+msgstr "persönlich"
+
+#: admin/partials/dots-upgrade-dashboard.php:231
+msgid "Personal Plan"
+msgstr "Persönlicher Plan"
+
+#: admin/partials/dots-upgrade-popup.php:59
+msgid ""
+"Personalize your attachments with custom icons and choose specific status "
+"emails for delivery."
+msgstr ""
+"Personalisieren Sie Ihre Anhänge mit benutzerdefinierten Symbolen und wählen "
+"Sie bestimmte Status-E-Mails für die Zustellung aus."
+
+#: admin/partials/dots-upgrade-dashboard.php:108
+msgid ""
+"Personalize your attachments with custom icons. Choose from a variety of "
+"default icons or upload your own to add a unique touch to your product pages."
+msgstr ""
+"Personalisieren Sie Ihre Anhänge mit benutzerdefinierten Symbolen. Wählen "
+"Sie aus einer Vielzahl von Standardsymbolen oder laden Sie Ihre eigenen hoch,"
+" um Ihren Produktseiten eine einzigartige Note zu verleihen."
+
+#: admin/class-woocommerce-product-attachment-admin.php:1438
+msgid "Please add CSV file!"
+msgstr "Bitte CSV-Datei hinzufügen!"
+
+#: admin/partials/wcpoa-plugin-settings-page.php:692
+msgid "Please choose a JPEG or PNG file."
+msgstr "Bitte wählen Sie eine JPEG-oder PNG-Datei."
+
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:113
+msgid "Please click on save changes to import."
+msgstr "Bitte klicken Sie auf änderungen speichern, zu importieren."
+
+#: admin/class-woocommerce-product-attachment-admin.php:145
+msgid ""
+"Please fill required fields in the WooCommerce Product Attachment section "
+"below."
+msgstr ""
+"Bitte füllen Sie die erforderlichen Felder im Abschnitt WooCommerce-"
+"Produktanhang unten aus."
+
+#: public/class-woocommerce-product-attachment-public.php:971
+#: public/class-woocommerce-product-attachment-public.php:991
+msgid "Please Login To Download Attachment"
+msgstr "Bitte melden Sie sich an, um den Anhang herunterzuladen"
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:442
+#: admin/partials/wcpoa-bulk-attachement-add.php:722
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:559
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:947
+#: admin/partials/wcpoa-plugin-settings-page.php:369
+#: admin/partials/wcpoa-plugin-settings-page.php:430
+#: admin/partials/wcpoa-plugin-settings-page.php:491
+#: admin/partials/wcpoa-product-attachment-settings.php:579
+#: admin/partials/wcpoa-product-attachment-settings.php:1010
+msgid "Processing"
+msgstr "Verarbeitung"
+
+#: admin/partials/header/plugin-header.php:76
+msgid "Product Attachment"
+msgstr "Produktanhang"
+
+#: admin/partials/wcpoa-plugin-get-started.php:60
+msgid "Product Attachment Admin Side WooCommerce Order Page"
+msgstr "Produkt-Anhang WooCommerce Admin Seite Um Seite"
+
+#: admin/class-woocommerce-product-attachment-admin.php:787
+msgid "Product Bulk Attachments"
+msgstr "Produkt-Massenanhänge"
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:232
+#: admin/partials/wcpoa-bulk-attachement-add.php:396
+#: admin/partials/wcpoa-bulk-attachement-add.php:679
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:255
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:512
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:902
+msgid "Product Details Page"
+msgstr "Produkt Details Seite"
+
+#: admin/partials/wcpoa-plugin-quick-info.php:20
+msgid "Product Name"
+msgstr "Produkt-Name"
+
+#: admin/partials/wcpoa-plugin-quick-info.php:16
+msgid "Product Type"
+msgstr "Produkt-Typ"
+
+#: admin/class-woocommerce-product-attachment-admin.php:870
+msgid "Publish"
+msgstr "Veröffentlichen"
+
+#: admin/partials/header/plugin-header.php:153
+msgid "Quick info"
+msgstr "Schnelle Information"
+
+#: admin/partials/wcpoa-plugin-quick-info.php:35
+msgid "Quick Start Guide"
+msgstr "Schnellstartanleitung"
+
+#: admin/partials/dots-plugin-setup-wizard.php:65
+#: admin/partials/dots-plugin-setup-wizard.php:67
+#: admin/partials/wcpoa-plugin-get-started.php:40
+msgid "Quick Tour"
+msgstr "Schnelle Tour"
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:454
+#: admin/partials/wcpoa-bulk-attachement-add.php:734
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:571
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:959
+#: admin/partials/wcpoa-product-attachment-settings.php:591
+#: admin/partials/wcpoa-product-attachment-settings.php:1022
+msgid "Refunded"
+msgstr "Erstattet"
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:213
+#: admin/partials/wcpoa-bulk-attachement-add.php:527
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:236
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:660
+#: admin/partials/wcpoa-product-attachment-settings.php:233
+#: admin/partials/wcpoa-product-attachment-settings.php:729
+msgid "Remove"
+msgstr "Entfernen"
+
+#: admin/partials/wcpoa-plugin-settings-page.php:731
+msgid "Remove Background Color from Icon"
+msgstr "Entfernen Sie die Hintergrundfarbe vom Symbol"
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:503
+#: admin/partials/wcpoa-bulk-attachement-add.php:773
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:633
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:1021
+msgid "Remove row"
+msgstr "Zeile entfernen"
+
+#: public/class-woocommerce-product-attachment-public.php:989
+msgid "Restrict To Download Attachment"
+msgstr "Auf das Herunterladen des Anhangs beschränken"
+
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:1033
+msgid "Save Changes"
+msgstr "Änderungen speichern"
+
+#: admin/partials/dots-upgrade-popup.php:64
+msgid "Save Now & Upgrade"
+msgstr "Jetzt sparen und upgraden"
+
+#: admin/partials/wcpoa-plugin-quick-info.php:61
+msgid "Search attachments shortcode"
+msgstr "Shortcode für Anhänge suchen"
+
+#: admin/partials/dots-plugin-setup-wizard.php:87
+msgid "Search Engine"
+msgstr "Search Engine"
+
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:621
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:1009
+#: admin/partials/wcpoa-product-attachment-settings.php:680
+#: admin/partials/wcpoa-product-attachment-settings.php:1100
+msgid "Seconds"
+msgstr "Sekunden"
+
+#: admin/class-woocommerce-product-attachment-admin.php:1259
+#: admin/class-woocommerce-product-attachment-admin.php:1330
+msgid "Security check failed!"
+msgstr "Sicherheitsüberprüfung fehlgeschlagen!"
+
+#: admin/class-woocommerce-product-attachment-admin.php:156
+msgid "Select a category"
+msgstr "Wählen Sie eine Kategorie"
+
+#: admin/partials/wcpoa-plugin-settings-page.php:341
+#: admin/partials/wcpoa-plugin-settings-page.php:402
+#: admin/partials/wcpoa-plugin-settings-page.php:463
+#| msgid "Select a position for attachment list on order details page. %s."
+msgid "Select a position for attachment list on order details page."
+msgstr ""
+"Wählen Sie auf der Seite mit den Bestelldetails eine Position für die "
+"Anhangsliste aus."
+
+#: admin/class-woocommerce-product-attachment-admin.php:155
+msgid "Select a product"
+msgstr "Wähle ein Produkt"
+
+#: admin/class-woocommerce-product-attachment-admin.php:157
+msgid "Select a tag"
+msgstr "Wählen Sie ein Tag aus"
+
+#: admin/class-woocommerce-product-attachment-admin.php:158
+msgid "Select an attribute"
+msgstr "Wählen Sie ein Attribut aus"
+
+#: admin/partials/wcpoa-plugin-settings-page.php:798
+#| msgid "Select an option/type to download the product attachments. %s."
+msgid "Select an option/type to download the product attachments."
+msgstr "Wählen Sie eine Option/einen Typ zum Herunterladen der Produktanhänge."
+
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:464
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:855
+msgid "Select Attributes"
+msgstr "Wählen Sie Attribute aus"
+
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:439
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:829
+msgid "Select Categories"
+msgstr "Wählen Sie Kategorien"
+
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:446
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:837
+msgid "Select categories for bulk attachment apply."
+msgstr "Wählen Sie Kategorien für bulk-Anlage anwenden."
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:371
+#: admin/partials/wcpoa-bulk-attachement-add.php:653
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:407
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:798
+#: admin/partials/wcpoa-product-attachment-settings.php:480
+#: admin/partials/wcpoa-product-attachment-settings.php:918
+msgid ""
+"Select Link Behavior: Specify whether you want the attachment link to open "
+"in a new window or the same window."
+msgstr ""
+"Linkverhalten auswählen: Geben Sie an, ob der Anhangslink in einem neuen "
+"Fenster oder im selben Fenster geöffnet werden soll."
+
+#: admin/partials/dots-plugin-setup-wizard.php:85
+msgid "Select One"
+msgstr "Select One"
+
+#: admin/partials/wcpoa-plugin-settings-page.php:351
+#: admin/partials/wcpoa-plugin-settings-page.php:412
+#: admin/partials/wcpoa-plugin-settings-page.php:473
+#| msgid ""
+#| "Select order status for which the attachment(s) will be visible.Leave "
+#| "unselected to apply to all."
+msgid ""
+"Select order status for which the attachment(s) will be visible. Leave "
+"unselected to apply to all."
+msgstr ""
+"Wählen Sie den Bestellstatus aus, für den die Anhänge sichtbar sein sollen. "
+"Lassen Sie die Option deaktiviert, um sie auf alle anzuwenden."
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:426
+#: admin/partials/wcpoa-bulk-attachement-add.php:706
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:543
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:931
+#: admin/partials/wcpoa-product-attachment-settings.php:562
+#: admin/partials/wcpoa-product-attachment-settings.php:993
+msgid ""
+"Select order status, where you want to showcase attachment. Leave unselected "
+"then apply to all."
+msgstr ""
+"Wählen Sie, um status, wo Sie wollen zu Schaufenster-Anlage. Lassen Sie "
+"deaktiviert, dann für alle gelten."
+
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:472
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:862
+msgid "Select product attributes for bulk attachment apply."
+msgstr "Wählen Sie Produktattribute für Massenanhänge aus."
+
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:459
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:849
+msgid "Select product tags for bulk attachment apply."
+msgstr "Wählen Sie Produkt-tags für bulk-Anlage anwenden."
+
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:427
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:817
+msgid "Select Products"
+msgstr "Produkte Auswählen"
+
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:434
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:824
+msgid "Select products for bulk attachment apply."
+msgstr "Wählen Sie Produkte für bulk-Anlage anwenden."
+
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:451
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:842
+msgid "Select Tags"
+msgstr "Wählen Sie Die Benötigten Tags"
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:310
+#: admin/partials/wcpoa-bulk-attachement-add.php:597
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:333
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:730
+#: admin/partials/wcpoa-product-attachment-settings.php:356
+msgid "Select the attachment type. Like Upload file / External URL"
+msgstr "Wählen Sie den Anhang geben. Wie Upload-Datei / Externe URL"
+
+#: admin/partials/wcpoa-product-attachment-settings.php:825
+msgid "Select the attachment type. Like Upload file / External URL."
+msgstr "Wählen Sie den Anhang geben. Wie Upload-Datei / Externe URL."
+
+#: admin/partials/wcpoa-plugin-settings-page.php:251
+#| msgid ""
+#| "Select to display product attachments to all or only to specific selected "
+#| "user roles. %s."
+msgid ""
+"Select to display product attachments to all or only to specific selected "
+"user roles."
+msgstr ""
+"Wählen Sie aus, ob Produktanhänge allen oder nur bestimmten ausgewählten "
+"Benutzerrollen angezeigt werden sollen."
+
+#: admin/partials/wcpoa-plugin-settings-page.php:348
+#: admin/partials/wcpoa-plugin-settings-page.php:409
+#: admin/partials/wcpoa-plugin-settings-page.php:470
+msgid "Select to which status email the attachment as to be attached"
+msgstr "Wählen Sie, um die status E-Mail, dass der Anhang beizufügen"
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:353
+#: admin/partials/wcpoa-bulk-attachement-add.php:638
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:377
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:771
+#: admin/partials/wcpoa-product-attachment-settings.php:440
+#: admin/partials/wcpoa-product-attachment-settings.php:879
+msgid "Select upload attachment File."
+msgstr "Wählen Sie \" upload attachment File."
+
+#: admin/partials/wcpoa-plugin-settings-page.php:248
+msgid ""
+"Select user role, which you want to display an attachment. Leave unselected "
+"then apply to all."
+msgstr ""
+"Wählen Sie die Benutzerrolle, die Sie anzeigen möchten eine Anlage. Lassen "
+"Sie deaktiviert, dann für alle gelten."
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:400
+#: admin/partials/wcpoa-bulk-attachement-add.php:683
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:516
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:906
+#| msgid ""
+#| "A select page where you want to showcase attachment like Product Page, "
+#| "Order page or Both."
+msgid ""
+"Select where you want to showcase the attachment - Product Page, Order Page, "
+"or Both."
+msgstr ""
+"Wählen Sie aus, wo Sie den Anhang präsentieren möchten – Produktseite, "
+"Bestellseite oder beides."
+
+#: admin/partials/wcpoa-plugin-settings-page.php:578
+#: admin/partials/wcpoa-plugin-settings-page.php:597
+#: admin/partials/wcpoa-plugin-settings-page.php:617
+#| msgid "Select whether to display attachments in Download tab or not. %s."
+msgid "Select whether to display attachments in Download tab or not."
+msgstr ""
+"Wählen Sie aus, ob Anhänge auf der Registerkarte „Download“ angezeigt werden "
+"sollen oder nicht."
+
+#: admin/partials/wcpoa-plugin-settings-page.php:543
+#| msgid "Select whether to display attachments in My Account page or not. %s."
+msgid "Select whether to display attachments in My Account page or not."
+msgstr ""
+"Wählen Sie aus, ob Anhänge auf der Seite „Mein Konto“ angezeigt werden "
+"sollen oder nicht."
+
+#: admin/partials/wcpoa-plugin-settings-page.php:326
+#: admin/partials/wcpoa-plugin-settings-page.php:387
+#: admin/partials/wcpoa-plugin-settings-page.php:448
+#| msgid "Select whether to display attachments in order emails or not. %s."
+msgid "Select whether to display attachments in order emails or not."
+msgstr ""
+"Wählen Sie aus, ob Anhänge in Bestell-E-Mails angezeigt werden sollen oder "
+"nicht."
+
+#: admin/partials/wcpoa-plugin-settings-page.php:559
+#| msgid "Select whether to display attachments in Thank You page or not. %s."
+msgid "Select whether to display attachments in Thank You page or not."
+msgstr ""
+"Wählen Sie aus, ob Anhänge auf der Danke-Seite angezeigt werden sollen oder "
+"nicht."
+
+#: admin/partials/wcpoa-plugin-settings-page.php:837
+#| msgid "Select whether to display size of the attached file or not. %s."
+msgid "Select whether to display size of the attached file or not."
+msgstr ""
+"Wählen Sie aus, ob die Größe der angehängten Datei angezeigt werden soll "
+"oder nicht."
+
+#: admin/partials/wcpoa-plugin-settings-page.php:885
+#| msgid ""
+#| "Select whether to open YouTube video links in a new tab in video format "
+#| "or not. %s."
+msgid ""
+"Select whether to open YouTube video links in a new tab in video format or "
+"not."
+msgstr ""
+"Wählen Sie aus, ob YouTube-Videolinks im Videoformat in einem neuen Tab "
+"geöffnet werden sollen oder nicht."
+
+#: admin/partials/wcpoa-plugin-settings-page.php:856
+#| msgid ""
+#| "Select whether to provide an option to your customers to upload files "
+#| "during the checkout or not. %s."
+msgid ""
+"Select whether to provide an option to your customers to upload files during "
+"the checkout or not."
+msgstr ""
+"Wählen Sie aus, ob Ihren Kunden während des Bezahlvorgangs die Möglichkeit "
+"zum Hochladen von Dateien geboten werden soll oder nicht."
+
+#: admin/partials/wcpoa-plugin-settings-page.php:639
+#| msgid "Select whether to show attachment expiry date or not. %s."
+msgid "Select whether to show attachment expiry date or not."
+msgstr ""
+"Wählen Sie aus, ob das Ablaufdatum des Anhangs angezeigt werden soll oder "
+"nicht."
+
+#: admin/partials/wcpoa-product-attachment-settings.php:501
+#: admin/partials/wcpoa-product-attachment-settings.php:937
+msgid ""
+"Select whether you want to display the attachment on the product page or not."
+msgstr ""
+"Wählen Sie aus, ob Sie den Anhang auf der Produktseite anzeigen möchten oder "
+"nicht."
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:416
+#: admin/partials/wcpoa-bulk-attachement-add.php:697
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:533
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:921
+#: admin/partials/wcpoa-product-attachment-settings.php:521
+#: admin/partials/wcpoa-product-attachment-settings.php:956
+msgid ""
+"Select whether you want to display the attachment only for logged-in users "
+"or not."
+msgstr ""
+"Wählen Sie aus, ob Sie den Anhang nur für angemeldete Benutzer anzeigen "
+"möchten oder nicht."
+
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:585
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:973
+#: admin/partials/wcpoa-product-attachment-settings.php:616
+#: admin/partials/wcpoa-product-attachment-settings.php:1042
+msgid "Selected time period after purchase"
+msgstr "Ausgewählten Zeitraum nach dem Kauf"
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:468
+#: admin/partials/wcpoa-bulk-attachement-add.php:748
+#: admin/partials/wcpoa-product-attachment-settings.php:620
+#: admin/partials/wcpoa-product-attachment-settings.php:625
+#: admin/partials/wcpoa-product-attachment-settings.php:1046
+#: admin/partials/wcpoa-product-attachment-settings.php:1051
+msgid "Selected time period after purchase 🔒"
+msgstr "Ausgewählter Zeitraum nach dem Kauf 🔒"
+
+#: admin/partials/dots-upgrade-dashboard.php:136
+msgid ""
+"Send a thank-you note and a discount coupon code as an attachment to "
+"encourage repeat purchases."
+msgstr ""
+"Senden Sie einen Dankesbrief und einen Rabatt-Gutscheincode als Anhang, um "
+"Wiederholungskäufe zu fördern."
+
+#: admin/partials/dots-upgrade-dashboard.php:149
+msgid ""
+"Send order confirmation emails with attached product manuals to give "
+"customers essential information upon purchase."
+msgstr ""
+"Senden Sie Bestellbestätigungs-E-Mails mit angehängten Produkthandbüchern, "
+"um Kunden beim Kauf wichtige Informationen zu geben."
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:471
+#: admin/partials/wcpoa-bulk-attachement-add.php:751
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:588
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:976
+#: admin/partials/wcpoa-product-attachment-settings.php:631
+#: admin/partials/wcpoa-product-attachment-settings.php:1057
+msgid "Set a specific date and specific time to access the attachment."
+msgstr ""
+"Legen Sie ein bestimmtes Datum und bestimmte Zeit auf die Anlage zugreifen."
+
+#: admin/partials/wcpoa-plugin-settings-page.php:780
+#| msgid "Set attachments action as download or view in browser. %s."
+msgid "Set attachments action as download or view in browser."
+msgstr ""
+"Legen Sie die Aktion für Anhänge auf Herunterladen oder Anzeigen im Browser "
+"fest."
+
+#: admin/partials/dots-upgrade-popup.php:60
+msgid ""
+"Set expiration periods for attachments and customize their placement on "
+"order details pages."
+msgstr ""
+"Legen Sie Ablaufzeiträume für Anhänge fest und passen Sie deren Platzierung "
+"auf den Bestelldetailseiten an."
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:462
+#: admin/partials/wcpoa-bulk-attachement-add.php:742
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:579
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:967
+#: admin/partials/wcpoa-product-attachment-settings.php:600
+#: admin/partials/wcpoa-product-attachment-settings.php:1029
+msgid "Set Expire date/time"
+msgstr "Set Verfallen Datum/Zeit"
+
+#: admin/partials/wcpoa-plugin-settings-page.php:811
+msgid "Set product attachment tab default selected"
+msgstr "Set Produkt Befestigung Registerkarte standardmäßig ausgewählt"
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:496
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:613
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:626
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:1001
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:1014
+#: admin/partials/wcpoa-product-attachment-settings.php:667
+#: admin/partials/wcpoa-product-attachment-settings.php:690
+#: admin/partials/wcpoa-product-attachment-settings.php:1088
+#: admin/partials/wcpoa-product-attachment-settings.php:1108
+msgid "Set time period, After that Attachment will not accessible."
+msgstr "Frist, Nach der die Anlage nicht zugänglich."
+
+#: admin/partials/wcpoa-plugin-get-started.php:44
+msgid "Setting Page"
+msgstr "Einstellung Seite"
+
+#: admin/partials/header/plugin-header.php:118
+#: includes/class-woocommerce-product-attachment.php:312
+msgid "Settings"
+msgstr "Einstellungen"
+
+#: admin/partials/header/plugin-header.php:166
+msgid "Shop Plugins"
+msgstr "Shop-Plugins"
+
+#: admin/partials/wcpoa-plugin-settings-page.php:299
+msgid "Show Attachments Button on Orders Listing Page"
+msgstr "Zeigen Sie Anhänge Schaltfläche auf Bestellungen Auflistung Seite"
+
+#: admin/partials/wcpoa-plugin-settings-page.php:630
+msgid "Show Attachments Expire Date"
+msgstr "Zeigen Sie Anhänge Verfallen Datum"
+
+#: admin/partials/wcpoa-plugin-settings-page.php:648
+#: admin/partials/wcpoa-plugin-settings-page.php:738
+#: admin/partials/wcpoa-plugin-settings-page.php:755
+msgid "Show Attachments File Icon / Download Button"
+msgstr "Zeigen Anhänge-Datei-Symbol / Schaltfläche Download"
+
+#: admin/partials/wcpoa-plugin-settings-page.php:569
+#: admin/partials/wcpoa-plugin-settings-page.php:586
+#: admin/partials/wcpoa-plugin-settings-page.php:606
+msgid "Show Attachments in Download Tab"
+msgstr "Zeigen Sie Anhänge in der Download-Registerkarte"
+
+#: admin/partials/wcpoa-plugin-settings-page.php:534
+msgid "Show Attachments in My Account Page"
+msgstr "Zeigen Sie Anhänge in \"Mein Konto\" - Seite"
+
+#: admin/partials/wcpoa-plugin-settings-page.php:550
+msgid "Show Attachments in Thank You Page"
+msgstr "Zeigen Sie Anhänge in der Danke-Seite"
+
+#: admin/partials/wcpoa-plugin-settings-page.php:317
+#: admin/partials/wcpoa-plugin-settings-page.php:378
+#: admin/partials/wcpoa-plugin-settings-page.php:439
+msgid "Show Attachments on Order Email"
+msgstr "Anzeigen von Anhängen auf E-Mail-Bestellung"
+
+#: admin/partials/wcpoa-plugin-settings-page.php:828
+msgid "Show attachments with size"
+msgstr "Zeigen Sie Anhänge mit der Größe"
+
+#: admin/partials/wcpoa-product-attachment-settings.php:488
+#: admin/partials/wcpoa-product-attachment-settings.php:926
+msgid "Show on Product page"
+msgstr "Zeigen auf die Produkt Seite"
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:405
+#: admin/partials/wcpoa-bulk-attachement-add.php:688
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:522
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:912
+#: admin/partials/wcpoa-product-attachment-settings.php:508
+#: admin/partials/wcpoa-product-attachment-settings.php:945
+msgid "Show only for logged in users"
+msgstr "Karte nur für angemeldete Benutzer"
+
+#: admin/partials/wcpoa-product-attachment-settings.php:139
+msgid "Show Product page"
+msgstr "Zeigen Produkt Seite"
+
+#: admin/partials/wcpoa-plugin-settings-page.php:847
+msgid "Show user attachments button on checkout page"
+msgstr "Schaltfläche Benutzeranhänge auf der Checkout-Seite anzeigen"
+
+#: admin/partials/wcpoa-plugin-settings-page.php:876
+msgid "Showcase Youtube Link in new tab"
+msgstr "Präsentieren Sie den Youtube-Link in einem neuen Tab"
+
+#: admin/partials/wcpoa-plugin-get-started.php:52
+msgid "Single Product Attachment Admin Side"
+msgstr "Einzigen Produkt Befestigung Admin-Seite"
+
+#: admin/partials/wcpoa-plugin-get-started.php:56
+msgid "Single Product Attachment Front Side"
+msgstr "Einzigen Produkt Befestigung Vorderseite"
+
+#: admin/partials/dots-plugin-setup-wizard.php:86
+msgid "Social Media"
+msgstr "Social Media"
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:245
+#: admin/partials/wcpoa-bulk-attachement-add.php:467
+#: admin/partials/wcpoa-bulk-attachement-add.php:477
+#: admin/partials/wcpoa-bulk-attachement-add.php:747
+#: admin/partials/wcpoa-bulk-attachement-add.php:758
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:268
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:584
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:594
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:972
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:983
+#: admin/partials/wcpoa-product-attachment-settings.php:260
+#: admin/partials/wcpoa-product-attachment-settings.php:609
+#: admin/partials/wcpoa-product-attachment-settings.php:641
+#: admin/partials/wcpoa-product-attachment-settings.php:1037
+#: admin/partials/wcpoa-product-attachment-settings.php:1064
+msgid "Specific Date"
+msgstr "Bestimmtes Datum"
+
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:418
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:808
+msgid "Specific Product, Category, Tags, Attributes"
+msgstr "Spezifisches Produkt, Kategorie, Tags, Attribute"
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:382
+#: admin/partials/wcpoa-bulk-attachement-add.php:664
+msgid "Specific Product, Category, Tags, Attributes 🔒"
+msgstr "Bestimmtes Produkt, Kategorie, Tags, Attribute 🔒"
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:247
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:270
+#: admin/partials/wcpoa-product-attachment-settings.php:262
+msgid "Specific Time"
+msgstr "Bestimmten Zeit"
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:276
+#: admin/partials/wcpoa-bulk-attachement-add.php:564
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:299
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:697
+msgid "Status"
+msgstr "Status"
+
+#: admin/partials/header/plugin-header.php:86
+msgid "Suggest"
+msgstr "Empfehlen"
+
+#: admin/partials/header/plugin-header.php:83
+#: includes/class-woocommerce-product-attachment.php:314
+msgid "Support"
+msgstr "Die Unterstützung"
+
+#: admin/partials/wcpoa-plugin-quick-info.php:38
+msgid "Support Forum"
+msgstr "Support Forum"
+
+#: admin/partials/dots-upgrade-dashboard.php:294
+msgid "support ticket"
+msgstr "Unterstüzungsticket"
+
+#: admin/partials/wcpoa-plugin-settings-page.php:133
+msgid "There is an error with the security check."
+msgstr "Bei der Sicherheitsüberprüfung ist ein Fehler aufgetreten."
+
+#: admin/partials/wcpoa-admin-order-attachments.php:126
+#: public/partials/wcpoa-get-order-attachments.php:363
+#: public/partials/wcpoa-get-order-attachments.php:554
+msgid "This Attachment Expired"
+msgstr "Diese Anlage Abgelaufen"
+
+#: admin/partials/wcpoa-admin-order-attachments.php:232
+#: admin/partials/wcpoa-admin-order-attachments.php:397
+#: admin/partials/wcpoa-admin-order-attachments.php:629
+#: public/class-woocommerce-product-attachment-public.php:596
+#: public/class-woocommerce-product-attachment-public.php:1159
+#: public/partials/wcpoa-get-order-attachments.php:834
+msgid "This Attachment Expired."
+msgstr "Diese Anlage Abgelaufen."
+
+#: admin/partials/wcpoa-admin-order-attachments.php:125
+#: admin/partials/wcpoa-admin-order-attachments.php:134
+#: admin/partials/wcpoa-admin-order-attachments.php:234
+#: admin/partials/wcpoa-admin-order-attachments.php:242
+#: admin/partials/wcpoa-admin-order-attachments.php:405
+#: admin/partials/wcpoa-admin-order-attachments.php:407
+#: admin/partials/wcpoa-admin-order-attachments.php:637
+#: admin/partials/wcpoa-admin-order-attachments.php:639
+#: public/class-woocommerce-product-attachment-public.php:597
+#: public/class-woocommerce-product-attachment-public.php:1158
+#: public/partials/wcpoa-get-order-attachments.php:362
+#: public/partials/wcpoa-get-order-attachments.php:368
+#: public/partials/wcpoa-get-order-attachments.php:553
+#: public/partials/wcpoa-get-order-attachments.php:559
+#: public/partials/wcpoa-get-order-attachments.php:835
+#: public/partials/wcpoa-get-order-attachments.php:843
+#| msgid "This Attachment Expire Date Is :: "
+msgid "This Attachment Expiry Date Is : "
+msgstr "Das Ablaufdatum dieses Anhangs ist : "
+
+#: admin/partials/wcpoa-admin-order-attachments.php:127
+msgid "This Attachment Is Never Expire"
+msgstr "Diese Anlage Ist Niemals Verfallen"
+
+#: admin/partials/wcpoa-admin-order-attachments.php:233
+msgid "This Attachment Is Never Expire."
+msgstr "Dieser Anhang läuft nie ab."
+
+#: admin/partials/wcpoa-admin-order-attachments.php:398
+#: admin/partials/wcpoa-admin-order-attachments.php:630
+msgid "This Attachment Never Expires."
+msgstr "Diese Anlage Läuft Nie Ab."
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:491
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:608
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:996
+#: admin/partials/wcpoa-product-attachment-settings.php:661
+#: admin/partials/wcpoa-product-attachment-settings.php:1082
+msgid "Time Period"
+msgstr "Zeitraum"
+
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:617
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:1005
+#: admin/partials/wcpoa-product-attachment-settings.php:673
+#: admin/partials/wcpoa-product-attachment-settings.php:1094
+msgid "Time Period Type"
+msgstr "Zeitraum Typ"
+
+#: admin/partials/wcpoa-plugin-quick-info.php:29
+msgid "to view license and terms of use."
+msgstr "anzeigen Lizenz-und Nutzungsbedingungen."
+
+#: admin/partials/dots-upgrade-dashboard.php:249
+msgid "Trusted by 100,000+ store owners and WP experts!"
+msgstr "Mehr als 100.000 Ladenbesitzer und WP-Experten vertrauen uns!"
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:128
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:137
+#: admin/partials/wcpoa-product-attachment-settings.php:135
+msgid "Type"
+msgstr "Typ"
+
+#: admin/partials/dots-upgrade-popup.php:56
+msgid ""
+"Unlock a world of possibilities for your WooCommerce store with our Premium "
+"Product Attachment plugin!"
+msgstr ""
+"Erschließen Sie Ihrem WooCommerce-Shop mit unserem Plugin \"Premium Product "
+"Attachment\" eine Welt voller Möglichkeiten!"
+
+#: admin/partials/dots-upgrade-popup.php:52
+#| msgid "Unlock Premium Features!"
+msgid "Unlock Premium Features Today!"
+msgstr "Schalten Sie noch heute Premium-Funktionen frei!"
+
+#: admin/partials/dots-upgrade-popup.php:48
+msgid "Unlock Premium Features with a %s%% Discount!"
+msgstr "Schalten Sie Premium-Funktionen mit einem %s%% Rabatt frei!"
+
+#: admin/class-woocommerce-product-attachment-admin.php:146
+msgid "Update Order"
+msgstr "Bestellung aktualisieren"
+
+#: admin/partials/header/plugin-header.php:100
+#: admin/partials/header/plugin-header.php:105
+msgid "Upgrade"
+msgstr "Aktualisierung"
+
+#: admin/partials/dots-upgrade-popup.php:41
+msgid "Upgrade to Pro"
+msgstr "Upgrade auf Pro"
+
+#: admin/partials/dots-upgrade-dashboard.php:169
+msgid "Upgrade to Unlock Premium Features"
+msgstr "Upgrade zum Freischalten von Premium-Funktionen"
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:316
+#: admin/partials/wcpoa-bulk-attachement-add.php:602
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:340
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:735
+#: admin/partials/wcpoa-product-attachment-settings.php:376
+#: admin/partials/wcpoa-product-attachment-settings.php:834
+msgid "Upload Attachment File"
+msgstr "Anhang Datei Hochladen"
+
+#: admin/partials/wcpoa-plugin-settings-page.php:663
+msgid "Upload Attachment File Icon"
+msgstr "Symbol für Anhang Datei Hochladen"
+
+#: admin/partials/wcpoa-plugin-settings-page.php:652
+#: admin/partials/wcpoa-plugin-settings-page.php:742
+#: admin/partials/wcpoa-plugin-settings-page.php:759
+msgid "Upload Icon"
+msgstr "Upload-Symbol"
+
+#: admin/partials/dots-upgrade-dashboard.php:112
+msgid ""
+"Upload your brand logo as a custom icon to add a professional touch to all "
+"attachments."
+msgstr ""
+"Laden Sie Ihr Markenlogo als benutzerdefiniertes Symbol hoch, um allen "
+"Anhängen eine professionelle Note zu verleihen."
+
+#: admin/partials/dots-upgrade-dashboard.php:111
+msgid ""
+"Use a shopping bag icon for product manuals to indicate downloadable "
+"documents."
+msgstr ""
+"Verwenden Sie ein Einkaufstaschensymbol für Produkthandbücher, um auf "
+"herunterladbare Dokumente hinzuweisen."
+
+#: admin/partials/dots-upgrade-dashboard.php:116
+msgid "User Attachments"
+msgstr "Benutzeranhänge"
+
+#: admin/partials/wcpoa-plugin-settings-page.php:245
+msgid "User Role Based Display Attachment"
+msgstr "Benutzer Rolle Basiert Anzeige-Anlage"
+
+#: admin/partials/wcpoa-product-attachment-settings.php:533
+#: admin/partials/wcpoa-product-attachment-settings.php:968
+msgid "Variants"
+msgstr "Varianten"
+
+#: admin/partials/dots-upgrade-dashboard.php:275
+msgid "Verified Customer"
+msgstr "Verifizierter Kunde"
+
+#: admin/partials/dots-upgrade-dashboard.php:91
+#: public/class-woocommerce-product-attachment-public.php:260
+msgid "Video Attachments"
+msgstr "Videoanhänge"
+
+#: admin/partials/wcpoa-plugin-settings-page.php:872
+msgid "Video Attachments settings"
+msgstr "Video-Anlagen-Einstellungen"
+
+#: admin/partials/wcpoa-plugin-settings-page.php:777
+#: public/class-woocommerce-product-attachment-public.php:1990
+#: public/class-woocommerce-product-attachment-public.php:2129
+#: public/class-woocommerce-product-attachment-public.php:2147
+#: public/class-woocommerce-product-attachment-public.php:2166
+msgid "View"
+msgstr "Ansicht"
+
+#: admin/partials/wcpoa-product-attachment-settings.php:1129
+msgid "View Documentation"
+msgstr "Anzeigen Der Dokumentation"
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:131
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:140
+msgid "Visibility"
+msgstr "Sichtbarkeit"
+
+#: admin/partials/dots-upgrade-dashboard.php:314
+msgid "We have a 14-day money-back guarantee."
+msgstr "Wir haben eine 14-tägige Geld-zurück-Garantie."
+
+#: admin/partials/dots-plugin-setup-wizard.php:25
+msgid "Welcome! 🤗"
+msgstr "Willkommen! 🤗"
+
+#: admin/partials/dots-upgrade-dashboard.php:303
+msgid "What payment methods do you accept?"
+msgstr "Welche Zahlungsmethoden werden akzeptiert?"
+
+#: admin/partials/dots-upgrade-dashboard.php:311
+msgid "What’s your refund policy?"
+msgstr "Wie sind Ihre Rückerstattungsrichtlinien?"
+
+#: admin/partials/dots-upgrade-dashboard.php:96
+msgid ""
+"With this feature, all YouTube videos will open in new tabs, ensuring a "
+"seamless browsing experience for your customers."
+msgstr ""
+"Mit dieser Funktion werden alle YouTube-Videos in neuen Tabs geöffnet und "
+"sorgen so für ein nahtloses Surferlebnis für Ihre Kunden."
+
+#: woocommerce-product-attachment.php:269
+msgid "WooCommerce"
+msgstr "WooCommerce"
+
+#: admin/class-woocommerce-product-attachment-admin.php:413
+#: woocommerce-product-attachment.php:268
+msgid "WooCommerce Product Attachment"
+msgstr "WooCommerce Product Attachment"
+
+#: admin/class-woocommerce-product-attachment-admin.php:871
+msgid "WooCommerce Product Bulk Attachments"
+msgstr "WooCommerce-Produkt-Bulk-Anlagen"
+
+#: admin/partials/wcpoa-plugin-quick-info.php:17
+msgid "WordPress Plugin"
+msgstr "WordPress-Plugin"
+
+#: admin/partials/dots-plugin-setup-wizard.php:83
+msgid "Would you mind telling how did you hear about us?"
+msgstr ""
+"Würde es Ihnen etwas ausmachen, zu erzählen, wie Sie von uns erfahren haben?"
+
+#: admin/partials/dots-plugin-setup-wizard.php:92
+msgid "WP Mayor"
+msgstr "WP Mayor"
+
+#: admin/partials/dots-plugin-setup-wizard.php:90
+msgid "WPBeginner"
+msgstr "WPBeginner"
+
+#: admin/partials/dots-plugin-setup-wizard.php:94
+msgid "WPExplorer"
+msgstr "WPExplorer"
+
+#: admin/partials/dots-plugin-setup-wizard.php:89
+msgid "WPLift"
+msgstr "WPLift"
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:368
+#: admin/partials/wcpoa-bulk-attachement-add.php:413
+#: admin/partials/wcpoa-bulk-attachement-add.php:650
+#: admin/partials/wcpoa-bulk-attachement-add.php:694
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:404
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:530
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:795
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:918
+#: admin/partials/wcpoa-plugin-settings-page.php:321
+#: admin/partials/wcpoa-plugin-settings-page.php:382
+#: admin/partials/wcpoa-plugin-settings-page.php:443
+#: admin/partials/wcpoa-plugin-settings-page.php:634
+#: admin/partials/wcpoa-plugin-settings-page.php:815
+#: admin/partials/wcpoa-plugin-settings-page.php:832
+#: admin/partials/wcpoa-plugin-settings-page.php:851
+#: admin/partials/wcpoa-plugin-settings-page.php:880
+#: admin/partials/wcpoa-product-attachment-settings.php:249
+#: admin/partials/wcpoa-product-attachment-settings.php:476
+#: admin/partials/wcpoa-product-attachment-settings.php:494
+#: admin/partials/wcpoa-product-attachment-settings.php:517
+#: admin/partials/wcpoa-product-attachment-settings.php:913
+#: admin/partials/wcpoa-product-attachment-settings.php:931
+#: admin/partials/wcpoa-product-attachment-settings.php:951
+msgid "Yes"
+msgstr "Ja"
+
+#: admin/partials/dots-upgrade-dashboard.php:292
+msgid ""
+"Yes! You can read our %s or submit a %s. We are very responsive and strive "
+"to do our best to help you."
+msgstr ""
+"Ja! Sie können unsere %s lesen oder eine %s senden. Wir reagieren schnell "
+"und tun unser Bestes, um Ihnen zu helfen."
+
+#: admin/partials/dots-plugin-setup-wizard.php:43
+#: admin/partials/dots-plugin-setup-wizard.php:51
+msgid "Yes, count me in!"
+msgstr "Ja, zähl mich mit!"
+
+#: admin/partials/dots-plugin-setup-wizard.php:78
+msgid "You are all set, almost!"
+msgstr "Sie sind fast fertig!"
+
+#: admin/partials/dots-upgrade-dashboard.php:258
+msgid ""
+"You are fully protected by our 100% Satisfaction Guarantee. If over the next "
+"14 days you are unhappy with our plugin or have an issue that we are unable "
+"to resolve, we'll happily consider offering a 100% refund of your money."
+msgstr ""
+"Sie sind durch unsere 100 % Zufriedenheitsgarantie vollständig geschützt. "
+"Wenn Sie innerhalb der nächsten 14 Tage mit unserem Plugin unzufrieden sind "
+"oder ein Problem haben, das wir nicht lösen können, erstatten wir Ihnen "
+"gerne 100 % Ihres Geldes zurück."
+
+#: admin/partials/dots-upgrade-dashboard.php:83
+msgid ""
+"You can add references such as PDF files, YouTube videos, and other external "
+"content to provide additional information to your customers."
+msgstr ""
+"Sie können Referenzen wie PDF-Dateien, YouTube-Videos und andere externe "
+"Inhalte hinzufügen, um Ihren Kunden zusätzliche Informationen "
+"bereitzustellen."
+
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:487
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:877
+msgid ""
+"You can assign a scheduling rule to selected items/categories or to all "
+"excluding the selected ones."
+msgstr ""
+"Sie können zuweisen eine scheduling-Regel auf ausgewählte Elemente/ - "
+"Kategorien oder für alle außer den ausgewählten."
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:385
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:421
+msgid ""
+"You can either assign this attachment to all products or assign it to "
+"specific products, categories, tags, or attributes as required."
+msgstr ""
+"Sie können diesen Anhang entweder allen Produkten zuweisen oder ihn je nach "
+"Bedarf bestimmten Produkten, Kategorien, Tags oder Attributen zuweisen."
+
+#: admin/partials/dots-upgrade-dashboard.php:306
+msgid ""
+"You can pay with your credit card using Stripe checkout. Or your PayPal "
+"account."
+msgstr ""
+"Sie können mit Ihrer Kreditkarte über Stripe Checkout bezahlen. Oder über "
+"Ihr PayPal-Konto."
+
+#: admin/partials/wcpoa-bulk-attachement-add.php:296
+#: admin/partials/wcpoa-bulk-attachement-add.php:583
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:319
+#: admin/partials/wcpoa-bulk-attachement-add__premium_only.php:716
+#: admin/partials/wcpoa-product-attachment-settings.php:307
+#: admin/partials/wcpoa-product-attachment-settings.php:784
+msgid ""
+"You can type a short description of the attachment file. So customers will "
+"get details about the attachment file."
+msgstr ""
+"Sie können geben Sie eine kurze Beschreibung des angehängten Datei. So "
+"erhalten Kunden details über die angehängte Datei."

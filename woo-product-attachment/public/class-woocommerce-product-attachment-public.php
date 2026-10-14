@@ -396,6 +396,47 @@ class Woocommerce_Product_Attachment_Public {
     }
 
     /**
+     * Whether a plugin attachment key maps to this media ID on an order line item.
+     *
+     * Used so a public product-page download_file key cannot unlock a different
+     * file stored on the same order (checkout/admin/other line-item media).
+     *
+     * @since 2.3.5
+     * @param string $attachment_id Media library attachment ID.
+     * @param string $download_file Plugin attachment key.
+     * @param string $order_id      Order ID.
+     * @return bool
+     */
+    private function wcpoa_order_key_matches_attachment( $attachment_id, $download_file, $order_id ) {
+        $attachment_id = (string) absint( $attachment_id );
+        $download_file = (string) $download_file;
+        $order_id = absint( $order_id );
+        if ( '' === $attachment_id || '0' === $attachment_id || '' === $download_file || !$order_id ) {
+            return false;
+        }
+        $order = wc_get_order( $order_id );
+        if ( !$order ) {
+            return false;
+        }
+        foreach ( $order->get_items( 'line_item' ) as $item_id => $item ) {
+            unset($item);
+            $order_att = wc_get_order_item_meta( $item_id, 'wcpoa_order_attachment_order_arr', true );
+            if ( empty( $order_att['wcpoa_attachment_ids'] ) || empty( $order_att['wcpoa_attachment_url'] ) || !is_array( $order_att['wcpoa_attachment_ids'] ) || !is_array( $order_att['wcpoa_attachment_url'] ) ) {
+                continue;
+            }
+            foreach ( $order_att['wcpoa_attachment_ids'] as $idx => $att_key ) {
+                if ( (string) $att_key !== $download_file ) {
+                    continue;
+                }
+                if ( isset( $order_att['wcpoa_attachment_url'][$idx] ) && (string) absint( $order_att['wcpoa_attachment_url'][$idx] ) === $attachment_id ) {
+                    return true;
+                }
+            }
+        }
+        return false;
+    }
+
+    /**
      * Whether the current user may access files scoped to a WooCommerce order.
      * Matches WC_Download_Handler: shop manager, order customer, or valid order key.
      *
@@ -472,9 +513,9 @@ class Woocommerce_Product_Attachment_Public {
             if ( $this->wcpoa_attachment_matches_download_key( $attachment_id, $download_file ) ) {
                 return true;
             }
-            // Historical order line-item copy of the attachment mapping.
+            // Historical order line-item copy: same key must map to this media on that order.
             if ( '' !== $order_id && '0' !== $order_id ) {
-                return $this->wcpoa_attachment_belongs_to_order( $attachment_id, $order_id );
+                return $this->wcpoa_order_key_matches_attachment( $attachment_id, $download_file, $order_id );
             }
         }
         return false;
@@ -529,12 +570,18 @@ class Woocommerce_Product_Attachment_Public {
                     if ( !empty( $wcpoa_order_attachment_items ) ) {
                         $wcpoa_attachment_ids = $wcpoa_order_attachment_items['wcpoa_attachment_ids'];
                         $wcpoa_order_attachment_expired = $wcpoa_order_attachment_items['wcpoa_order_attachment_expired'];
-                        $wcpoa_order_attachment_expired_new = array();
-                        $wcpoa_order_attachment_expired_new = array_combine( $wcpoa_attachment_ids, $wcpoa_order_attachment_expired );
+                        $wcpoa_order_attachment_urls = ( isset( $wcpoa_order_attachment_items['wcpoa_attachment_url'] ) && is_array( $wcpoa_order_attachment_items['wcpoa_attachment_url'] ) ? $wcpoa_order_attachment_items['wcpoa_attachment_url'] : array() );
                         $download_file = filter_input( INPUT_GET, 'download_file', FILTER_SANITIZE_SPECIAL_CHARS );
-                        if ( !empty( $wcpoa_order_attachment_expired_new ) ) {
-                            foreach ( $wcpoa_order_attachment_expired_new as $attach_key => $attach_value ) {
-                                if ( $attach_key === $download_file && (strtotime( $attach_value ) >= $wcpoa_today_date || empty( $attach_value )) ) {
+                        if ( !empty( $wcpoa_attachment_ids ) && is_array( $wcpoa_attachment_ids ) ) {
+                            foreach ( $wcpoa_attachment_ids as $attach_idx => $attach_key ) {
+                                if ( $attach_key !== $download_file ) {
+                                    continue;
+                                }
+                                if ( !isset( $wcpoa_order_attachment_urls[$attach_idx] ) || (string) absint( $wcpoa_order_attachment_urls[$attach_idx] ) !== (string) absint( $attachment_id ) ) {
+                                    continue;
+                                }
+                                $attach_value = ( isset( $wcpoa_order_attachment_expired[$attach_idx] ) ? $wcpoa_order_attachment_expired[$attach_idx] : '' );
+                                if ( strtotime( $attach_value ) >= $wcpoa_today_date || empty( $attach_value ) ) {
                                     $download_flag = 1;
                                 }
                             }
@@ -546,8 +593,9 @@ class Woocommerce_Product_Attachment_Public {
                         if ( !empty( $wcpoa_bulk_att_data ) ) {
                             foreach ( $wcpoa_bulk_att_data as $wcpoa_bulk_value ) {
                                 $wcpoa_attachment_ids = ( !empty( $wcpoa_bulk_value['wcpoa_attachments_id'] ) ? $wcpoa_bulk_value['wcpoa_attachments_id'] : array() );
+                                $wcpoa_bulk_file = ( isset( $wcpoa_bulk_value['wcpoa_attachment_file'] ) ? (string) absint( $wcpoa_bulk_value['wcpoa_attachment_file'] ) : '' );
                                 $wcpoa_bulk_order_attachment_expired_new = $wcpoa_bulk_value['wcpoa_expired_date'];
-                                if ( $wcpoa_attachment_ids === $download_file && (strtotime( $wcpoa_bulk_order_attachment_expired_new ) >= $wcpoa_today_date || empty( $wcpoa_bulk_order_attachment_expired_new )) ) {
+                                if ( $wcpoa_attachment_ids === $download_file && $wcpoa_bulk_file === (string) absint( $attachment_id ) && (strtotime( $wcpoa_bulk_order_attachment_expired_new ) >= $wcpoa_today_date || empty( $wcpoa_bulk_order_attachment_expired_new )) ) {
                                     $download_flag = 1;
                                 }
                             }
