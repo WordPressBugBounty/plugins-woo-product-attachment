@@ -606,7 +606,13 @@ class Woocommerce_Product_Attachment_Public {
                     }
                 }
             }
-            wp_die( sprintf( esc_html__( '<strong>This Attachement is Expired.</strong> You are no longer to download this attachement.', 'woocommerce-product-attachment' ) ) );
+            wp_die( wp_kses( sprintf( 
+                /* translators: %s: bold expired heading */
+                __( '%s You are no longer to download this attachement.', 'woocommerce-product-attachment' ),
+                '<strong>' . esc_html__( 'This Attachement is Expired.', 'woocommerce-product-attachment' ) . '</strong>'
+             ), array(
+                'strong' => array(),
+            ) ) );
         }
         // Product-page / bulk: attachment_id + download_file (already authorized).
         if ( !empty( $attachment_id ) && !empty( $download_file ) ) {
@@ -1255,6 +1261,30 @@ class Woocommerce_Product_Attachment_Public {
     }
 
     /**
+     * Get the Checkout Page Attachments
+     *
+     * @since 2.1.7
+     * 
+     * @param $order_id
+     */
+    /**
+     * Read checkout attachment IDs from an order (HPOS-safe).
+     *
+     * @since 2.3.6
+     * @param int|WC_Order $order Order ID or object.
+     * @return string Comma-separated attachment IDs.
+     */
+    private function wcpoa_get_checkout_attachment_ids( $order ) {
+        if ( !$order instanceof WC_Order ) {
+            $order = wc_get_order( $order );
+        }
+        if ( !$order instanceof WC_Order ) {
+            return '';
+        }
+        return (string) $order->get_meta( '_wcpoa_checkout_attachment_ids', true );
+    }
+
+    /**
      * Get the Customer Orders Attachments
      *
      * @since 2.1.7
@@ -1380,17 +1410,20 @@ class Woocommerce_Product_Attachment_Public {
      * @param $order
      */
     public function wcpoa_emails_attach_downloadables( $attachments, $email_id, $order ) {
+        if ( !is_array( $attachments ) ) {
+            $attachments = array();
+        }
         $order_id = null;
         if ( is_array( $order ) ) {
             if ( isset( $order['order_id'] ) ) {
                 $order_id = $order['order_id'];
                 $order = wc_get_order( $order_id );
             } else {
-                return;
+                return $attachments;
             }
         }
         if ( !is_a( $order, 'WC_Order' ) ) {
-            return;
+            return $attachments;
         }
         $order_id = $order->get_id();
         $wcpoa_email_order_status = get_option( 'wcpoa_email_order_status' );
@@ -1423,7 +1456,7 @@ class Woocommerce_Product_Attachment_Public {
                 foreach ( $items as $item_id => $item ) {
                     $_product = wc_get_product( $item['product_id'] );
                     if ( !is_a( $_product, 'WC_Product' ) ) {
-                        return;
+                        continue;
                     }
                     $wcpoa_order_attachment_items = wc_get_order_item_meta( $item_id, 'wcpoa_order_attachment_order_arr', true );
                     $wcpoa_order_product_variation_id = $item['variation_id'];
@@ -1534,7 +1567,7 @@ class Woocommerce_Product_Attachment_Public {
             }
             // over
             /* Attachments from user checkout */
-            $wcpoa_checkout_all_ids = get_post_meta( $order_id, '_wcpoa_checkout_attachment_ids', true );
+            $wcpoa_checkout_all_ids = $this->wcpoa_get_checkout_attachment_ids( $order_id );
             if ( !empty( $wcpoa_checkout_all_ids ) && "" !== $wcpoa_checkout_all_ids ) {
                 $id_checkout_array = explode( ",", $wcpoa_checkout_all_ids );
                 foreach ( $id_checkout_array as $wcpoa_checkout_id ) {
@@ -1567,7 +1600,8 @@ class Woocommerce_Product_Attachment_Public {
          * @param array $attachments File paths to attach.
          * @example add_filter( 'wcpoa_email_attachments', '__return_false' );
          */
-        return apply_filters( 'wcpoa_email_attachments', $attachments );
+        $filtered_attachments = apply_filters( 'wcpoa_email_attachments', $attachments );
+        return ( is_array( $filtered_attachments ) ? $filtered_attachments : array() );
     }
 
     /**

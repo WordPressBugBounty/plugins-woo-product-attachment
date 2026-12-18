@@ -3,10 +3,10 @@ Contributors: dots,jitendrabanjara1991,niravcse006
 Donate link: https://www.thedotstore.com/
 Tags: attachment,woocommerce,productattachment,orderattachment,dots
 Requires at least: 5.0
-Tested up to: 7.1.3
-WC tested up to: 11.2.1
-Stable tag: 2.3.5
-Requires PHP: 7.2
+Tested up to: 7.2
+WC tested up to: 11.4.0
+Stable tag: 2.3.6
+Requires PHP: 7.4
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -14,7 +14,7 @@ Plugin lets you easily upload any file type (images, documents, videos, etc.) to
 
 == Description ==
 
-<a href="https://bit.ly/3qjiooM"> Product Attachment for WooCommerce </a> Plugin will help you to attach/ upload any kind of files for a customer orders.
+<a href="https://www.thedotstore.com/woocommerce-product-attachment/?utm_source=wporg&utm_medium=freepluginlink&utm_campaign=pattachment_free&utm_term=wporg_free_to_pro"> Product Attachment for WooCommerce </a> Plugin will help you to attach/ upload any kind of files for a customer orders.
 
 You can attach any type of file like Images, documents, videos and many more.
 
@@ -49,7 +49,7 @@ Pro Plugin Demo: <a href="https://pluginsdemo.thedotstore.com/woocommerce-produc
 
 = Product Attachment for WooCommerce Pro version: =
 
-Need even more? upgrade to <a href="https://bit.ly/3qjiooM">Product Attachment for WooCommerce Pro</a> version and get access to all extra features available in Product Attachment for WooCommerce Pro.
+Need even more? upgrade to <a href="https://www.thedotstore.com/woocommerce-product-attachment/?utm_source=wporg&utm_medium=freepluginlink&utm_campaign=pattachment_free&utm_term=wporg_free_to_pro">Product Attachment for WooCommerce Pro</a> version and get access to all extra features available in Product Attachment for WooCommerce Pro.
 
 = Add attachment with below key features =
 <ol>
@@ -120,6 +120,13 @@ Ans: By Product Attachment for WooCommerce plugin you can enable “set date exp
 11.
 
 == Changelog ==
+= 2.3.6 =
+* [Bug Fix] Fixed expired download message HTML escaping so bold text renders correctly.
+* [Bug Fix] Fixed admin order attachment meta box screen detection under HPOS.
+* [Enhancement] Compatible with WooCommerce 11.4.x
+* [Enhancement] Compatible with WordPress 7.2.x
+* [Enhancement] Updated minimum required PHP version to 7.4
+
 = 2.3.5 =
 * [Bug Fix] Applied an security fix to address a reported vulnerability
 * [Enhancement] Compatible with WooCommerce 11.2.x

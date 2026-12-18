@@ -19,7 +19,6 @@
  * @subpackage Woocommerce_Product_Attachment/admin
  * @author     Multidots <inquiry@multidots.in>
  */
-use Automattic\WooCommerce\Internal\DataStores\Orders\CustomOrdersTableController;
 use Automattic\WooCommerce\Utilities\OrderUtil;
 class Woocommerce_Product_Attachment_Admin {
     /**
@@ -57,6 +56,32 @@ class Woocommerce_Product_Attachment_Admin {
      *
      * @since    1.0.0
      */
+    /**
+     * Whether the current admin screen is a WooCommerce order edit/list screen (CPT or HPOS).
+     *
+     * @since 2.3.6
+     * @param WP_Screen|null $current_screen Current screen object.
+     * @return bool
+     */
+    private function wcpoa_is_order_admin_screen( $current_screen = null ) {
+        if ( !$current_screen ) {
+            $current_screen = get_current_screen();
+        }
+        if ( !$current_screen ) {
+            return false;
+        }
+        if ( !empty( $current_screen->post_type ) && 'shop_order' === $current_screen->post_type ) {
+            return true;
+        }
+        if ( class_exists( '\\Automattic\\WooCommerce\\Utilities\\OrderUtil' ) && method_exists( '\\Automattic\\WooCommerce\\Utilities\\OrderUtil', 'get_order_admin_screen' ) ) {
+            return $current_screen->id === OrderUtil::get_order_admin_screen();
+        }
+        if ( function_exists( 'wc_get_page_screen_id' ) ) {
+            return $current_screen->id === wc_get_page_screen_id( 'shop-order' );
+        }
+        return 'woocommerce_page_wc-orders' === $current_screen->id;
+    }
+
     public function wcpoa_enqueue_styles() {
         /**
          * This function is provided for demonstration purposes only.
@@ -70,9 +95,10 @@ class Woocommerce_Product_Attachment_Admin {
          * class.
          */
         $current_screen = get_current_screen();
-        $post_type = $current_screen->post_type;
+        $post_type = ( $current_screen && !empty( $current_screen->post_type ) ? $current_screen->post_type : '' );
         $menu_page = filter_input( INPUT_GET, 'page', FILTER_SANITIZE_SPECIAL_CHARS );
-        if ( isset( $menu_page ) && !empty( $menu_page ) && ($menu_page === "woocommerce_product_attachment" || $menu_page === "wcpoa_bulk_attachment" || $menu_page === "woocommerce_product_attachment-account") || !empty( $post_type ) && ($post_type === 'product' || $post_type === 'shop_order') ) {
+        $is_order_screen = $this->wcpoa_is_order_admin_screen( $current_screen );
+        if ( isset( $menu_page ) && !empty( $menu_page ) && ($menu_page === "woocommerce_product_attachment" || $menu_page === "wcpoa_bulk_attachment" || $menu_page === "woocommerce_product_attachment-account") || !empty( $post_type ) && ($post_type === 'product' || $post_type === 'shop_order') || $is_order_screen ) {
             wp_enqueue_style( 'thickbox' );
             wp_enqueue_style(
                 $this->plugin_name . '-font-awesome',
@@ -123,7 +149,7 @@ class Woocommerce_Product_Attachment_Admin {
                 $this->version,
                 'all'
             );
-            if ( isset( $post_type ) && ($post_type !== 'product' && $post_type !== 'shop_order') ) {
+            if ( isset( $post_type ) && ($post_type !== 'product' && $post_type !== 'shop_order') && !$is_order_screen ) {
                 wp_enqueue_style(
                     $this->plugin_name . '-plugin-new-style',
                     plugin_dir_url( __FILE__ ) . 'css/plugin-new-style.css',
@@ -162,8 +188,9 @@ class Woocommerce_Product_Attachment_Admin {
          * class.
          */
         $current_screen = get_current_screen();
-        $post_type = $current_screen->post_type;
+        $post_type = ( $current_screen && !empty( $current_screen->post_type ) ? $current_screen->post_type : '' );
         $menu_page = filter_input( INPUT_GET, 'page', FILTER_SANITIZE_SPECIAL_CHARS );
+        $is_order_screen = $this->wcpoa_is_order_admin_screen( $current_screen );
         if ( isset( $menu_page ) && !empty( $menu_page ) && ($menu_page === "woocommerce_product_attachment" || $menu_page === "wcpoa_bulk_attachment" || $menu_page === "woocommerce_product_attachment-account") || !empty( $post_type ) && $post_type === 'product' ) {
             wp_enqueue_script( 'postbox' );
             wp_enqueue_script( 'jquery' );
@@ -223,7 +250,7 @@ class Woocommerce_Product_Attachment_Admin {
                 'select_category'            => __( 'Select a category', 'woocommerce-product-attachment' ),
                 'select_tag'                 => __( 'Select a tag', 'woocommerce-product-attachment' ),
                 'select_attributes'          => __( 'Select an attribute', 'woocommerce-product-attachment' ),
-                'is_plugin_page'             => ( isset( $post_type ) && ($post_type !== 'product' && $post_type !== 'shop_order') ? 'yes' : 'no' ),
+                'is_plugin_page'             => ( isset( $post_type ) && ($post_type !== 'product' && $post_type !== 'shop_order') && !$is_order_screen ? 'yes' : 'no' ),
             ) );
             // Freemius checkout popup library for upgrade
             if ( !(wpap_fs()->is__premium_only() && wpap_fs()->can_use_premium_code()) ) {
@@ -236,7 +263,8 @@ class Woocommerce_Product_Attachment_Admin {
                 );
             }
         }
-        if ( !empty( $post_type ) && $post_type === 'shop_order' ) {
+        // CPT shop_order or HPOS woocommerce_page_wc-orders.
+        if ( $is_order_screen ) {
         }
         if ( isset( $menu_page ) && !empty( $menu_page ) && $menu_page === "wcpoa_bulk_attachment" ) {
             wp_dequeue_script( 'wp-auth-check' );
@@ -308,11 +336,11 @@ class Woocommerce_Product_Attachment_Admin {
         if ( empty( $GLOBALS['admin_page_hooks']['dots_store'] ) ) {
             add_menu_page(
                 'Dotstore Plugins',
-                'Dotstore Plugins',
-                'null',
+                __( 'Dotstore Plugins', 'woocommerce-product-attachment' ),
+                'manage_options',
                 'dots_store',
-                array($this, 'dot_store_menu_page'),
-                'dashicons-marker',
+                array($this, ''),
+                'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMCAyMCI+PHBhdGggZmlsbD0iYmxhY2siIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTEwIDJhOCA4IDAgMSAwIDAgMTYgOCA4IDAgMCAwIDAtMTZ6bTAgMi41YTUuNSA1LjUgMCAxIDEgMCAxMSA1LjUgNS41IDAgMCAxIDAtMTF6Ii8+PGNpcmNsZSBmaWxsPSJibGFjayIgY3g9IjEwIiBjeT0iMTAiIHI9IjMiLz48L3N2Zz4=',
                 25
             );
         }
@@ -691,11 +719,7 @@ class Woocommerce_Product_Attachment_Admin {
      * @since 1.0.0
      */
     public function wcpoa_order_add_meta_boxes() {
-        if ( class_exists( 'Automattic\\WooCommerce\\Internal\\DataStores\\Orders\\CustomOrdersTableController' ) ) {
-            $screen = ( wc_get_container()->get( CustomOrdersTableController::class )->custom_orders_table_usage_is_enabled() ? wc_get_page_screen_id( 'shop-order' ) : 'shop_order' );
-        } else {
-            $screen = 'shop_order';
-        }
+        $screen = $this->wcpoa_get_order_meta_box_screen();
         $order_meta_title = get_option( 'wcpoa_admin_order_tab_name' );
         add_meta_box(
             'wcpoa_order_meta_fields',
@@ -713,11 +737,7 @@ class Woocommerce_Product_Attachment_Admin {
      * @since 1.0.0
      */
     public function wcpoa_order_add_attachment_meta_boxes() {
-        if ( class_exists( 'Automattic\\WooCommerce\\Internal\\DataStores\\Orders\\CustomOrdersTableController' ) ) {
-            $screen = ( wc_get_container()->get( CustomOrdersTableController::class )->custom_orders_table_usage_is_enabled() ? wc_get_page_screen_id( 'shop-order' ) : 'shop_order' );
-        } else {
-            $screen = 'shop_order';
-        }
+        $screen = $this->wcpoa_get_order_meta_box_screen();
         $order_meta_title = 'Add Attachments';
         add_meta_box(
             'wcpoa_order_attachment_meta_fields',
@@ -730,16 +750,28 @@ class Woocommerce_Product_Attachment_Admin {
     }
 
     /**
+     * Order edit screen ID for meta boxes (CPT or HPOS).
+     *
+     * @since 2.3.6
+     * @return string
+     */
+    private function wcpoa_get_order_meta_box_screen() {
+        if ( class_exists( '\\Automattic\\WooCommerce\\Utilities\\OrderUtil' ) && OrderUtil::custom_orders_table_usage_is_enabled() ) {
+            if ( function_exists( 'wc_get_page_screen_id' ) ) {
+                return wc_get_page_screen_id( 'shop-order' );
+            }
+            return 'woocommerce_page_wc-orders';
+        }
+        return 'shop_order';
+    }
+
+    /**
      * User checkout page attachment listing widget
-     * 
+     *
      * @since 1.0.0
      */
     public function wcpoa_checkout_attachment_meta_boxes() {
-        if ( class_exists( 'Automattic\\WooCommerce\\Internal\\DataStores\\Orders\\CustomOrdersTableController' ) ) {
-            $screen = ( wc_get_container()->get( CustomOrdersTableController::class )->custom_orders_table_usage_is_enabled() ? wc_get_page_screen_id( 'shop-order' ) : 'shop_order' );
-        } else {
-            $screen = 'shop_order';
-        }
+        $screen = $this->wcpoa_get_order_meta_box_screen();
         $order_meta_title = 'User Attachments';
         add_meta_box(
             'wcpoa_checkout_attachment_meta_fields',
@@ -820,7 +852,9 @@ class Woocommerce_Product_Attachment_Admin {
         $wcpoa_all_ids = '';
         if ( class_exists( 'Automattic\\WooCommerce\\Utilities\\OrderUtil' ) && OrderUtil::custom_orders_table_usage_is_enabled() ) {
             $_order = wc_get_order( $order_id );
-            $wcpoa_all_ids = $_order->get_meta( '_wcpoa_order_attachments', true );
+            if ( $_order && is_object( $_order ) ) {
+                $wcpoa_all_ids = $_order->get_meta( '_wcpoa_order_attachments', true );
+            }
         } else {
             $wcpoa_all_ids = get_post_meta( $order_id, '_wcpoa_order_attachments', true );
         }
@@ -872,8 +906,10 @@ class Woocommerce_Product_Attachment_Admin {
                 if ( OrderUtil::custom_orders_table_usage_is_enabled() ) {
                     // HPOS usage is enabled.
                     $order = wc_get_order( $order_id );
-                    $order->update_meta_data( '_wcpoa_order_attachments', $wcpoa_media_ids );
-                    $order->save();
+                    if ( $order && is_object( $order ) ) {
+                        $order->update_meta_data( '_wcpoa_order_attachments', $wcpoa_media_ids );
+                        $order->save();
+                    }
                 } else {
                     // Traditional CPT-based orders are in use.
                     update_post_meta( $order_id, '_wcpoa_order_attachments', $wcpoa_media_ids );

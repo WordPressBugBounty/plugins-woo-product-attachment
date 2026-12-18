@@ -2,9 +2,9 @@
 # This file is distributed under the GPL-2.0+.
 msgid ""
 msgstr ""
-"Project-Id-Version: Product Attachment for WooCommerce (Premium) 2.3.5\n"
+"Project-Id-Version: Product Attachment for WooCommerce (Premium) 2.3.6\n"
 "Report-Msgid-Bugs-To: https://www.multidots.com/contact/\n"
-"POT-Creation-Date: 2026-10-14 13:41:24+00:00\n"
+"POT-Creation-Date: 2026-12-18 05:36:11+00:00\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -24,102 +24,106 @@ msgstr ""
 "X-Textdomain-Support: yes\n"
 "X-Generator: grunt-wp-i18n 1.0.3\n"
 
-#: admin/class-woocommerce-product-attachment-admin.php:152
+#: admin/class-woocommerce-product-attachment-admin.php:183
 msgid ""
 "Please fill required fields in the WooCommerce Product Attachment section "
 "below."
 msgstr ""
 
-#: admin/class-woocommerce-product-attachment-admin.php:153
+#: admin/class-woocommerce-product-attachment-admin.php:184
 msgid "Update Order"
 msgstr ""
 
-#: admin/class-woocommerce-product-attachment-admin.php:154
+#: admin/class-woocommerce-product-attachment-admin.php:185
 msgid "New bulk attachment successfully inserted."
 msgstr ""
 
-#: admin/class-woocommerce-product-attachment-admin.php:155
+#: admin/class-woocommerce-product-attachment-admin.php:186
 msgid "Bulk attachment successfully saved."
 msgstr ""
 
-#: admin/class-woocommerce-product-attachment-admin.php:156
+#: admin/class-woocommerce-product-attachment-admin.php:187
 msgid "Bulk attachment successfully edited."
 msgstr ""
 
-#: admin/class-woocommerce-product-attachment-admin.php:157
+#: admin/class-woocommerce-product-attachment-admin.php:188
 msgid "Bulk attachment deleted successfully."
 msgstr ""
 
-#: admin/class-woocommerce-product-attachment-admin.php:158
+#: admin/class-woocommerce-product-attachment-admin.php:189
 msgid "Bulk attachment imported successfully."
 msgstr ""
 
-#: admin/class-woocommerce-product-attachment-admin.php:159
+#: admin/class-woocommerce-product-attachment-admin.php:190
 msgid "Bulk attachment order changed successfully."
 msgstr ""
 
-#: admin/class-woocommerce-product-attachment-admin.php:162
+#: admin/class-woocommerce-product-attachment-admin.php:193
 msgid "Select a product"
 msgstr ""
 
-#: admin/class-woocommerce-product-attachment-admin.php:163
+#: admin/class-woocommerce-product-attachment-admin.php:194
 msgid "Select a category"
 msgstr ""
 
-#: admin/class-woocommerce-product-attachment-admin.php:164
+#: admin/class-woocommerce-product-attachment-admin.php:195
 msgid "Select a tag"
 msgstr ""
 
-#: admin/class-woocommerce-product-attachment-admin.php:165
+#: admin/class-woocommerce-product-attachment-admin.php:196
 msgid "Select an attribute"
 msgstr ""
 
-#: admin/class-woocommerce-product-attachment-admin.php:352
+#: admin/class-woocommerce-product-attachment-admin.php:302
+msgid "Dotstore Plugins"
+msgstr ""
+
+#: admin/class-woocommerce-product-attachment-admin.php:393
 msgid ""
 "<strong>We need your support</strong> to keep updating and improving the "
 "plugin. Please <a href=\"%1$s\" target=\"_blank\">help us by leaving a good "
 "review</a> :) Thanks!"
 msgstr ""
 
-#: admin/class-woocommerce-product-attachment-admin.php:444
+#: admin/class-woocommerce-product-attachment-admin.php:485
 #: woocommerce-product-attachment.php:271
 msgid "WooCommerce Product Attachment"
 msgstr ""
 
-#: admin/class-woocommerce-product-attachment-admin.php:699
+#: admin/class-woocommerce-product-attachment-admin.php:746
 msgid "No attachments found."
 msgstr ""
 
-#: admin/class-woocommerce-product-attachment-admin.php:721
+#: admin/class-woocommerce-product-attachment-admin.php:768
 msgid "Save order to add attachment"
 msgstr ""
 
-#: admin/class-woocommerce-product-attachment-admin.php:736
+#: admin/class-woocommerce-product-attachment-admin.php:785
 #: includes/class-wcpoa-checkout-blocks-integration.php:97
 #: public/class-woocommerce-product-attachment-public.php:195
 msgid "Add Attachment"
 msgstr ""
 
-#: admin/class-woocommerce-product-attachment-admin.php:828
+#: admin/class-woocommerce-product-attachment-admin.php:879
 #: admin/partials/header/plugin-header.php:152
 #: admin/partials/wcpoa-plugin-settings-page.php:137
 #: admin/partials/wcpoa-plugin-settings-page.php:185
 msgid "Dismiss this notice."
 msgstr ""
 
-#: admin/class-woocommerce-product-attachment-admin.php:849
+#: admin/class-woocommerce-product-attachment-admin.php:900
 msgid "Product Bulk Attachments"
 msgstr ""
 
-#: admin/class-woocommerce-product-attachment-admin.php:863
+#: admin/class-woocommerce-product-attachment-admin.php:914
 msgid "Bulk Product Attachment Import and Export"
 msgstr ""
 
-#: admin/class-woocommerce-product-attachment-admin.php:869
+#: admin/class-woocommerce-product-attachment-admin.php:920
 msgid "Delete All Product Attachments"
 msgstr ""
 
-#: admin/class-woocommerce-product-attachment-admin.php:879
+#: admin/class-woocommerce-product-attachment-admin.php:930
 msgid ""
 "Import and Export product attachments in bulk using product SKUs. Ensure "
 "your products have SKUs and upload a CSV file for import. Imported "
@@ -127,88 +131,88 @@ msgid ""
 "on SKUs. "
 msgstr ""
 
-#: admin/class-woocommerce-product-attachment-admin.php:882
+#: admin/class-woocommerce-product-attachment-admin.php:933
 msgid "Import Attachments"
 msgstr ""
 
-#: admin/class-woocommerce-product-attachment-admin.php:882
+#: admin/class-woocommerce-product-attachment-admin.php:933
 msgid "Import bulk product attachments from a CSV file with predefined format."
 msgstr ""
 
-#: admin/class-woocommerce-product-attachment-admin.php:890
+#: admin/class-woocommerce-product-attachment-admin.php:941
 msgid "View Documentation & Download Sample CSV"
 msgstr ""
 
-#: admin/class-woocommerce-product-attachment-admin.php:901
+#: admin/class-woocommerce-product-attachment-admin.php:952
 #: admin/partials/wcpoa-bulk-attachement-add.php:103
 msgid "Import"
 msgstr ""
 
-#: admin/class-woocommerce-product-attachment-admin.php:905
+#: admin/class-woocommerce-product-attachment-admin.php:956
 msgid "Export Attachments"
 msgstr ""
 
-#: admin/class-woocommerce-product-attachment-admin.php:911
+#: admin/class-woocommerce-product-attachment-admin.php:962
 msgid ""
 "Exporting the attachments will generate a CSV file containing all products "
 "that have attachments, including their SKUs and associated file details."
 msgstr ""
 
-#: admin/class-woocommerce-product-attachment-admin.php:913
+#: admin/class-woocommerce-product-attachment-admin.php:964
 #: admin/partials/wcpoa-bulk-attachement-add.php:104
 msgid "Export"
 msgstr ""
 
-#: admin/class-woocommerce-product-attachment-admin.php:935
+#: admin/class-woocommerce-product-attachment-admin.php:986
 msgid "Publish"
 msgstr ""
 
-#: admin/class-woocommerce-product-attachment-admin.php:936
+#: admin/class-woocommerce-product-attachment-admin.php:987
 msgid "WooCommerce Product Bulk Attachments"
 msgstr ""
 
-#: admin/class-woocommerce-product-attachment-admin.php:1378
+#: admin/class-woocommerce-product-attachment-admin.php:1429
 msgid "No file data provided."
 msgstr ""
 
-#: admin/class-woocommerce-product-attachment-admin.php:1383
+#: admin/class-woocommerce-product-attachment-admin.php:1434
 msgid "Invalid JSON data."
 msgstr ""
 
-#: admin/class-woocommerce-product-attachment-admin.php:1430
+#: admin/class-woocommerce-product-attachment-admin.php:1481
 msgid "Processed %d of %d attachments."
 msgstr ""
 
-#: admin/class-woocommerce-product-attachment-admin.php:1448
-#: admin/class-woocommerce-product-attachment-admin.php:1519
+#: admin/class-woocommerce-product-attachment-admin.php:1499
+#: admin/class-woocommerce-product-attachment-admin.php:1570
 msgid "Security check failed!"
 msgstr ""
 
-#: admin/class-woocommerce-product-attachment-admin.php:1495
+#: admin/class-woocommerce-product-attachment-admin.php:1546
 msgid "All attachments have been deleted successfully!"
 msgstr ""
 
-#: admin/class-woocommerce-product-attachment-admin.php:1500
+#: admin/class-woocommerce-product-attachment-admin.php:1551
 msgid "No Attachment Found in all Products!"
 msgstr ""
 
-#: admin/class-woocommerce-product-attachment-admin.php:1633
+#: admin/class-woocommerce-product-attachment-admin.php:1684
 msgid "Error writing CSV file."
 msgstr ""
 
-#: admin/class-woocommerce-product-attachment-admin.php:1638
+#: admin/class-woocommerce-product-attachment-admin.php:1689
 msgid "No attachments found for export!"
 msgstr ""
 
-#: admin/class-woocommerce-product-attachment-admin.php:1670
+#: admin/class-woocommerce-product-attachment-admin.php:1721
 msgid "Please add CSV file!"
 msgstr ""
 
-#: admin/class-woocommerce-product-attachment-admin.php:1833
+#: admin/class-woocommerce-product-attachment-admin.php:1884
 msgid "Import process completed! Some product SKUs are not match with product list."
 msgstr ""
 
-#: admin/class-woocommerce-product-attachment-admin.php:1838
+#: admin/class-woocommerce-product-attachment-admin.php:1889
 msgid "Data has been successfully imported!"
 msgstr ""
 
@@ -419,7 +423,7 @@ msgid ""
 msgstr ""
 
 #: admin/partials/dots-upgrade-dashboard.php:91
-#: public/class-woocommerce-product-attachment-public.php:766
+#: public/class-woocommerce-product-attachment-public.php:777
 msgid "Video Attachments"
 msgstr ""
 
@@ -848,8 +852,8 @@ msgstr ""
 #: admin/partials/wcpoa-admin-order-attachments.php:434
 #: admin/partials/wcpoa-admin-order-attachments.php:670
 #: admin/partials/wcpoa-admin-order-attachments.php:672
-#: public/class-woocommerce-product-attachment-public.php:1108
-#: public/class-woocommerce-product-attachment-public.php:1692
+#: public/class-woocommerce-product-attachment-public.php:1119
+#: public/class-woocommerce-product-attachment-public.php:1703
 #: public/partials/wcpoa-get-order-attachments.php:363
 #: public/partials/wcpoa-get-order-attachments.php:369
 #: public/partials/wcpoa-get-order-attachments.php:554
@@ -872,8 +876,8 @@ msgstr ""
 #: admin/partials/wcpoa-admin-order-attachments.php:259
 #: admin/partials/wcpoa-admin-order-attachments.php:424
 #: admin/partials/wcpoa-admin-order-attachments.php:662
-#: public/class-woocommerce-product-attachment-public.php:1107
-#: public/class-woocommerce-product-attachment-public.php:1693
+#: public/class-woocommerce-product-attachment-public.php:1118
+#: public/class-woocommerce-product-attachment-public.php:1704
 #: public/partials/wcpoa-get-order-attachments.php:835
 msgid "This Attachment Expired."
 msgstr ""
@@ -2019,10 +2023,10 @@ msgid "Download"
 msgstr ""
 
 #: admin/partials/wcpoa-plugin-settings-page.php:706
-#: public/class-woocommerce-product-attachment-public.php:2544
-#: public/class-woocommerce-product-attachment-public.php:2679
-#: public/class-woocommerce-product-attachment-public.php:2697
-#: public/class-woocommerce-product-attachment-public.php:2716
+#: public/class-woocommerce-product-attachment-public.php:2578
+#: public/class-woocommerce-product-attachment-public.php:2713
+#: public/class-woocommerce-product-attachment-public.php:2731
+#: public/class-woocommerce-product-attachment-public.php:2750
 msgid "View"
 msgstr ""
 
@@ -2189,19 +2193,19 @@ msgstr ""
 
 #: includes/class-wcpoa-checkout-blocks-integration.php:103
 #: public/class-woocommerce-product-attachment-public.php:204
-#: public/class-woocommerce-product-attachment-public.php:2998
+#: public/class-woocommerce-product-attachment-public.php:3029
 msgid "Supported formats:"
 msgstr ""
 
 #: includes/class-wcpoa-checkout-blocks-integration.php:104
 #: public/class-woocommerce-product-attachment-public.php:205
-#: public/class-woocommerce-product-attachment-public.php:2999
+#: public/class-woocommerce-product-attachment-public.php:3030
 msgid "PDF, DOC, DOCX, JPG, JPEG, PNG, GIF, ZIP, TXT, XLS, XLSX, PPT, MOV"
 msgstr ""
 
 #: includes/class-wcpoa-checkout-blocks-integration.php:107
 #: public/class-woocommerce-product-attachment-public.php:208
-#: public/class-woocommerce-product-attachment-public.php:3006
+#: public/class-woocommerce-product-attachment-public.php:3037
 #. translators: %s: maximum upload file size
 msgid "Maximum file size: %s"
 msgstr ""
@@ -2234,33 +2238,36 @@ msgstr ""
 
 #: public/class-woocommerce-product-attachment-public.php:596
 #: public/class-woocommerce-product-attachment-public.php:605
-#: public/class-woocommerce-product-attachment-public.php:706
+#: public/class-woocommerce-product-attachment-public.php:717
 msgid "You are not allowed to download this attachment."
 msgstr ""
 
 #: public/class-woocommerce-product-attachment-public.php:597
 #: public/class-woocommerce-product-attachment-public.php:606
-#: public/class-woocommerce-product-attachment-public.php:707
+#: public/class-woocommerce-product-attachment-public.php:718
 msgid "Forbidden"
 msgstr ""
 
-#: public/class-woocommerce-product-attachment-public.php:690
-msgid ""
-"<strong>This Attachement is Expired.</strong> You are no longer to download "
-"this attachement."
+#: public/class-woocommerce-product-attachment-public.php:694
+#. translators: %s: bold expired heading
+msgid "%s You are no longer to download this attachement."
 msgstr ""
 
-#: public/class-woocommerce-product-attachment-public.php:1061
-#: public/class-woocommerce-product-attachment-public.php:1645
+#: public/class-woocommerce-product-attachment-public.php:695
+msgid "This Attachement is Expired."
+msgstr ""
+
+#: public/class-woocommerce-product-attachment-public.php:1072
+#: public/class-woocommerce-product-attachment-public.php:1656
 msgid "Invalid URL"
 msgstr ""
 
-#: public/class-woocommerce-product-attachment-public.php:1505
-#: public/class-woocommerce-product-attachment-public.php:1525
+#: public/class-woocommerce-product-attachment-public.php:1516
+#: public/class-woocommerce-product-attachment-public.php:1536
 msgid "Please Login To Download Attachment"
 msgstr ""
 
-#: public/class-woocommerce-product-attachment-public.php:1523
+#: public/class-woocommerce-product-attachment-public.php:1534
 msgid "Restrict To Download Attachment"
 msgstr ""
 
@@ -2324,8 +2331,8 @@ msgstr ""
 #: public/partials/wcpoa-download-tab-attachments.php:1022
 #: public/partials/wcpoa-download-tab-attachments.php:1043
 #: public/partials/wcpoa-download-tab-attachments.php:1064
-#: public/partials/wcpoa-download-tab-attachments.php:1105
-#: public/partials/wcpoa-download-tab-attachments.php:1142
+#: public/partials/wcpoa-download-tab-attachments.php:1107
+#: public/partials/wcpoa-download-tab-attachments.php:1144
 msgid "Order #%s"
 msgstr ""
 

@@ -16,7 +16,7 @@
  * Plugin Name: Product Attachment for WooCommerce
  * Plugin URI:        https://www.thedotstore.com/
  * Description:       Product Attachment for WooCommerce Plugin will help you to attach/ upload any kind of files for a customer orders. You can attach any type of file like Images, documents, videos and many more..
- * Version:           2.3.5
+ * Version:           2.3.6
  * Author:            theDotstore
  * Author URI:        https://profiles.wordpress.org/dots
  * License:           GPL-2.0+
@@ -26,9 +26,9 @@
  * Requires Plugins:  woocommerce
  *
  * WC requires at least: 4.5
- * WP tested up to:      7.1.3
- * WC tested up to:      11.2.1
- * Requires PHP:         7.2
+ * WP tested up to:      7.2
+ * WC tested up to:      11.4.0
+ * Requires PHP:         7.4
  * Requires at least:    5.0
  */
 // If this file is called directly, abort.
@@ -87,7 +87,7 @@ if ( !defined( 'WCPOA_PLUGIN_PATH' ) ) {
     define( 'WCPOA_PLUGIN_PATH', plugin_dir_path( __FILE__ ) );
 }
 if ( !defined( 'WCPOA_PLUGIN_VERSION' ) ) {
-    define( 'WCPOA_PLUGIN_VERSION', '2.3.5' );
+    define( 'WCPOA_PLUGIN_VERSION', '2.3.6' );
 }
 if ( !defined( 'WCPOA_PLUGIN_BASENAME' ) ) {
     define( 'WCPOA_PLUGIN_BASENAME', plugin_basename( __FILE__ ) );

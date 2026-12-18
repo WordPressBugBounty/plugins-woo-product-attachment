@@ -1085,8 +1085,10 @@ if((int)$wcpoa_att_download_restrict_flag === 1 && $wcpoa_att_in_my_acc === "wcp
         }
     endif;
 
-    // Get the Checkout Page Attachments 
-    $wcpoa_checkout_all_ids = get_post_meta( $items_order_id, '_wcpoa_checkout_attachment_ids', true );
+    // Get the Checkout Page Attachments (HPOS-safe).
+    $wcpoa_checkout_all_ids = ( isset( $wc_order ) && is_a( $wc_order, 'WC_Order' ) )
+        ? $wc_order->get_meta( '_wcpoa_checkout_attachment_ids', true )
+        : '';
     if( !empty( $wcpoa_checkout_all_ids ) && "" !== $wcpoa_checkout_all_ids ){
         $id_checkout_array = explode( ",", $wcpoa_checkout_all_ids );
         foreach ($id_checkout_array as $wcpoa_checkout_id){
